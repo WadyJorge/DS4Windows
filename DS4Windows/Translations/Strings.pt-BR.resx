@@ -363,40 +363,40 @@
     <value>Perfis</value>
   </data>
   <data name="NoControllersConnected" xml:space="preserve">
-    <value>Nenhum controle conectado (Max {0})</value>
+    <value>Nenhum Controle Conectado (Máx {0})</value>
   </data>
   <data name="FlickThreshold" xml:space="preserve">
-    <value>Flick Limiar</value>
+    <value>Limiar de Flick</value>
   </data>
   <data name="FlickTime" xml:space="preserve">
-    <value>Flick Tempo</value>
+    <value>Tempo de Flick</value>
   </data>
   <data name="MinAngleThreshold" xml:space="preserve">
-    <value>Limiar de ângulo</value>
+    <value>Limiar do Ângulo Mínimo</value>
   </data>
   <data name="RealWorldCalibration" xml:space="preserve">
-    <value>Calibração do mundo real</value>
+    <value>Calibração Real</value>
   </data>
   <data name="AddWindowTitleRule" xml:space="preserve">
-    <value>Adicionar regra de título de janela</value>
+    <value>Adicionar regra de título da janela</value>
   </data>
   <data name="WindowTitleRule" xml:space="preserve">
-    <value>Regra do título da janela</value>
+    <value>Regra de título da janela</value>
   </data>
   <data name="SendGameFeedbackToPhysicalController" xml:space="preserve">
-    <value>Envie feedback do jogo para o controlador físico</value>
+    <value>Enviar o feedback do jogo ao controle físico</value>
   </data>
   <data name="SendGameFeedbackToPhysicalControllerTip" xml:space="preserve">
-    <value>Recomendado. Envia rumble, háptica DualSense convertida, efeitos de desencadeamento adaptativo compatíveis e iluminação do controlador dos jogos para o controlador físico conectado. Desligue-o apenas quando um controlador não pode receber a saída; desativá-lo remove esses efeitos de feedback do jogo. Reconecte o controlador após alterar esta configuração.</value>
+    <value>Recomendado. Envia vibração, efeitos hápticos do DualSense convertidos, efeitos compatíveis dos gatilhos adaptáveis e iluminação enviados pelos jogos ao controle físico conectado. Desative esta opção apenas se um controle não puder receber a saída; ao desativá-la, esses efeitos de feedback dos jogos deixam de ser enviados. Reconecte o controle após alterar esta configuração.</value>
   </data>
   <data name="ViGEmPluginFailure" xml:space="preserve">
-    <value>O controlador virtual não conseguiu iniciar (erro {0}). Abra Configurações &gt; Controladores e selecione Instalar / Reparar VIIPER.</value>
+    <value>O controle virtual não pôde iniciar (erro {0}). Acesse Configurações &gt; Componentes e selecione Instalar / Reparar VIIPER. Consulte o log para mais detalhes.</value>
   </data>
   <data name="CRC32Fail" xml:space="preserve">
-    <value>Verificações de integridade de dados falharam para o dispositivo sem fio.</value>
+    <value>A verificação de integridade dos dados do dispositivo sem fio falhou. O dispositivo será fechado.</value>
   </data>
   <data name="FutureNetNotInstalled" xml:space="preserve">
-    <value>O .NET 5 Runtime não foi detectado no seu sistema. Por favor, baixe e instale o .NET 5 Runtime para garantir a compatibilidade com futuras edições do DS4Windows. Você será redirecionado para a página de download do .NET 5 Runtime quando fechar esta janela.</value>
+    <value>O .NET 5 Runtime não foi detectado no sistema. Baixe e instale o .NET 5 Runtime para garantir a compatibilidade com versões futuras do DS4Windows. Ao fechar esta janela, você será redirecionado à página de download do .NET 5 Runtime.</value>
   </data>
   <data name="UpgradeNetCaption" xml:space="preserve">
     <value>Por favor, atualize o .NET Runtime</value>
@@ -3306,7 +3306,7 @@ O backup: </value>
     <value>Esconde controladores físicos selecionados dos jogos para ajudar a evitar entradas duplicadas. DS4Windows deve permanecer permitido acessá-los.</value>
   </data>
   <data name="UI_65D48235A91EE221" xml:space="preserve">
-    <value>Startup</value>
+    <value>Iniciar</value>
   </data>
   <data name="UI_660D9CBE49A75D90" xml:space="preserve">
     <value>Monitoramento portuário</value>
@@ -3478,7 +3478,7 @@ O backup: </value>
     <value>Execute ambas as ações com puxão total, em seguida, solte ambas assim que o gatilho se afastar da parada final.</value>
   </data>
   <data name="UI_6F55F7A6FECC3298" xml:space="preserve">
-    <value>DS4Windows Startup falhou</value>
+    <value>A inicialização do DS4Windows falhou</value>
   </data>
   <data name="UI_6F5F80B763A6D68F" xml:space="preserve">
     <value>Use iluminação de perfil ou deixe o jogo controlar a barra de luz.</value>
@@ -4034,10 +4034,10 @@ O backup: </value>
     <value>Custom — ver configurações do Gyro</value>
   </data>
   <data name="UI_8D53B1E0D958A669" xml:space="preserve">
-    <value>Startup, comportamento de janela e notificações.</value>
+    <value>Iniciar, comportamento de janela e notificações.</value>
   </data>
   <data name="UI_8D6119ABAE8F59DF" xml:space="preserve">
-    <value>Prompt me quando VIIPER precisa de instalação</value>
+    <value>Avise-me quando o VIIPER precisar de instalação</value>
   </data>
   <data name="UI_8DD33C5BF4D47E93" xml:space="preserve">
     <value>Uma mão por vez</value>
@@ -4046,7 +4046,7 @@ O backup: </value>
     <value>Guia</value>
   </data>
   <data name="UI_8DD6857BAF026850" xml:space="preserve">
-    <value>Mutação</value>
+    <value>Mutar</value>
   </data>
   <data name="UI_8DD8CBAABF98A695" xml:space="preserve">
     <value>Conheça os controladores virtuais Moonlight e Sunshine</value>
@@ -5590,16 +5590,16 @@ O backup: </value>
     <value>Utilize filtros de frequência personalizados</value>
   </data>
   <data name="UI_DBA23F14C1094CBD" xml:space="preserve">
-    <value>Cópia do Log</value>
+    <value>Copiar Log</value>
   </data>
   <data name="UI_DBA25ECB1CC7E4FE" xml:space="preserve">
-    <value>Nenhum controlador selecionado</value>
+    <value>Nenhum controle selecionado</value>
   </data>
   <data name="UI_DBB740E530E25A5F" xml:space="preserve">
     <value>Mantenha um botão selecionado para parar o Joy-Con; liberte-o para retomar o seu alvo.</value>
   </data>
   <data name="UI_DBCD5E7BB7A0F538" xml:space="preserve">
-    <value>Luzes</value>
+    <value>Claro</value>
   </data>
   <data name="UI_DBF786A076A2BCFB" xml:space="preserve">
     <value>O dispositivo de áudio do controlador selecionado está apagado ou em volume zero nas configurações de som do Windows.</value>

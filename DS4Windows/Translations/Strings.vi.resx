@@ -602,13 +602,13 @@ Changes to this option takes effect at the gamepad connection time.</value>
     <value>Kích hoạt dịch vụ giám sát</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>Hỗ trợ tay cầm PS4</value>
+    <value>Hỗ trợ tay cầm DualShock 4</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>DualSense Hỗ trợ điều khiển</value>
+    <value>Hỗ trợ tay cầm DualSense / Edge</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>Hỗ trợ tay cầm JoyCon</value>
+    <value>Hỗ trợ tay cầm Joy-Con</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Hỗ trợ tay cầm Switch Pro</value>
@@ -662,7 +662,7 @@ Changes to this option takes effect at the gamepad connection time.</value>
     <value>Thức dậy từ đình chỉ</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>Hỗ trợ tay cầm PS3</value>
+    <value>Hỗ trợ tay cầm DualShock 3</value>
   </data>
   <data name="AddWindowTitleRule" xml:space="preserve">
     <value>Add Window Title Quy tắc</value>
@@ -6973,5 +6973,60 @@ Backup : </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Chỉnh sửa trong danh sách</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Chuyển âm thanh micrô của tay cầm sang Windows</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>Điểm cuối micro DS4Windows được mở trong Windows.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>Để sử dụng USB trực tiếp, hãy chọn micro DualSense vật lý trong mục Nhập trong cài đặt âm thanh Windows.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows sử dụng bốn kênh cho âm thanh USB DualSense. Các kênh phía trước mang âm thanh và các kênh phía sau mang haptics bản địa.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows có thể tự động ẩn các bộ điều khiển vật lý để ngăn chặn nhập đôi. HidHide che giấu trình điều khiển áp dụng các quy tắc được cấu hình trên Windows. Sử dụng máy khách cấu hình HidHide cho các quy tắc thủ công.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Cho phép DS4Windows quản lý các quy tắc ẩn cho bộ điều khiển vật lý và bật HidHide che đậy trình điều khiển khi cần thiết. tắt điều này để tự quản lý các quy tắc trong HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>Cài đặt hỗ trợ điều khiển không thể được lưu.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER đã chạy.</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Khởi chạy VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER cần chú ý. Kiểm tra trạng thái hoặc sử dụng cài đặt / sửa chữa VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Chạy · Kết nối không có sẵn</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Tự động ẩn · bật</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Tự động ẩn · tắt</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>Ẩn bằng trình điều khiển HidHide · bật</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>Ẩn bằng trình điều khiển HidHide · tắt</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>Ẩn bằng trình điều khiển HidHide · không có thông tin</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Cài đặt HidHide để mở máy khách cấu hình của nó.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>Máy khách cấu hình HidHide không thể tìm thấy.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Mở HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>Chuyển tiếp micro cần một giao diện âm thanh VIIPER PlayStation.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>Chuyển tiếp micro cần một giao diện âm thanh VIIPER PlayStation. Windows vẫn có thể sử dụng micro USB vật lý trực tiếp.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>Không phát hiện tay cầm nào. Hãy kết nối tay cầm qua USB hoặc Bluetooth và kiểm tra xem loại tay cầm đó đã được bật chưa.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>Khởi động lại quá trình hiệu chỉnh con quay hồi chuyển cho tay cầm đã chọn. Đặt tay cầm trên một mặt phẳng chắc chắn và giữ yên khoảng năm giây sau khi bấm.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Kết nối và chọn một tay cầm trước khi hiệu chỉnh con quay hồi chuyển.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Đã bắt đầu hiệu chỉnh con quay hồi chuyển của {0}. Hãy giữ yên tay cầm.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Đã hiệu chỉnh xong con quay hồi chuyển của {0}.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>Quá trình hiệu chỉnh con quay hồi chuyển đã dừng vì {0} bị ngắt kết nối.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>Chưa hoàn tất hiệu chỉnh con quay hồi chuyển của {0}. Hãy giữ yên tay cầm và thử lại.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>Tên sản phẩm USB</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Chọn Áp dụng để sử dụng màu này.</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Ứng dụng Moonlight/Sunshine Virtual Controller</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Bật hỗ trợ cho tay cầm Nintendo Switch Pro đời đầu. Switch 2 Pro được phát hiện riêng.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Tự động bật hỗ trợ tay cầm</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Bật hỗ trợ cho tay cầm vật lý được nhận diện khi kết nối. Những loại bạn tắt thủ công vẫn bị tắt.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>Đã phát hiện {0}. Bật hỗ trợ trong “Cài đặt thiết bị” để sử dụng với DS4Windows.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Bật hỗ trợ</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Đóng</value>
   </data>
 </root>

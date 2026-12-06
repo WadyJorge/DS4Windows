@@ -80,6 +80,7 @@ namespace DS4Windows
         ViiperXboxOne,
         ViiperGenericJoystick,
         ViiperGameCube,
+        ViiperDS3,
     }
 
     public static class OutContTypeCompatibility
@@ -106,6 +107,7 @@ namespace DS4Windows
                 OutContType.ViiperXboxOne => "Xbox One / Series",
                 OutContType.ViiperGenericJoystick => "Generic Joystick",
                 OutContType.ViiperGameCube => "GameCube Controller",
+                OutContType.ViiperDS3 => "DualShock 3",
                 _ => "None",
             };
         }
@@ -1055,6 +1057,16 @@ namespace DS4Windows
                 };
             }
 
+            if (conType == DS4Windows.OutContType.ViiperDS3)
+            {
+                return key switch
+                {
+                    X360Controls.Back => "Select",
+                    X360Controls.Start => "Start",
+                    _ => ds4DefaultNames.GetValueOrDefault(key),
+                };
+            }
+
             if (conType == DS4Windows.OutContType.ViiperGenericJoystick)
             {
                 return GenericJoystickOutputLabels.Get(key);
@@ -1195,11 +1207,11 @@ namespace DS4Windows
 
         public static Dictionary<TrayIconChoice, string> iconChoiceResources = new Dictionary<TrayIconChoice, string>
         {
-            [TrayIconChoice.Default] = $"{Global.RESOURCES_PREFIX}/DS4W.ico",
-            [TrayIconChoice.Colored] = $"{Global.RESOURCES_PREFIX}/DS4W.ico",
-            [TrayIconChoice.White] = $"{Global.RESOURCES_PREFIX}/DS4W - White.ico",
-            [TrayIconChoice.Black] = $"{Global.RESOURCES_PREFIX}/DS4W - Black.ico",
-            [TrayIconChoice.Battery] = $"{RESOURCES_PREFIX}/DS4W.ico"
+            [TrayIconChoice.Default] = $"{Global.RESOURCES_PREFIX}/Icons/Tray/App.ico",
+            [TrayIconChoice.Colored] = $"{Global.RESOURCES_PREFIX}/Icons/Tray/App.ico",
+            [TrayIconChoice.White] = $"{Global.RESOURCES_PREFIX}/Icons/Tray/AppWhite.ico",
+            [TrayIconChoice.Black] = $"{Global.RESOURCES_PREFIX}/Icons/Tray/AppBlack.ico",
+            [TrayIconChoice.Battery] = $"{RESOURCES_PREFIX}/Icons/Tray/App.ico"
         };
 
         public static void SaveWhere(string path)
@@ -2009,6 +2021,12 @@ namespace DS4Windows
         public static bool GetMinToTaskbar()
         {
             return m_Config.minToTaskbar;
+        }
+
+        internal static DS4WinWPF.DS4Control.MacroEditorWindowBounds MacroEditorBounds
+        {
+            get => m_Config.macroEditorBounds;
+            set => m_Config.macroEditorBounds = value;
         }
 
         public static int FormWidth
@@ -5163,6 +5181,7 @@ namespace DS4Windows
         public bool gameBarBluetoothInputRecovery = true;
 
         public const int DEFAULT_FORM_WIDTH = 782;
+        internal DS4WinWPF.DS4Control.MacroEditorWindowBounds macroEditorBounds;
         public int formWidth = DEFAULT_FORM_WIDTH;
 
         public const int DEFAULT_FORM_HEIGHT = 550;
@@ -5645,6 +5664,7 @@ namespace DS4Windows
                 case OutContType.ViiperXboxOne: result = "ViiperXboxOne"; break;
                 case OutContType.ViiperGenericJoystick: result = "ViiperGenericJoystick"; break;
                 case OutContType.ViiperGameCube: result = "ViiperGameCube"; break;
+                case OutContType.ViiperDS3: result = "ViiperDS3"; break;
                 default: break;
             }
 
@@ -5670,6 +5690,7 @@ namespace DS4Windows
                 case "ViiperXboxOne": id = OutContType.ViiperXboxOne; break;
                 case "ViiperGenericJoystick": id = OutContType.ViiperGenericJoystick; break;
                 case "ViiperGameCube": id = OutContType.ViiperGameCube; break;
+                case "ViiperDS3": id = OutContType.ViiperDS3; break;
                 default: break;
             }
 
@@ -5928,6 +5949,9 @@ namespace DS4Windows
                 xmlDS3PressureStart.InnerText = ds3PressureSettings[device].StartPercent.ToString(CultureInfo.InvariantCulture); rootElement.AppendChild(xmlDS3PressureStart);
                 XmlNode xmlDS3PressureFull = m_Xdoc.CreateNode(XmlNodeType.Element, "DS3PressureFullPercent", null);
                 xmlDS3PressureFull.InnerText = ds3PressureSettings[device].FullPercent.ToString(CultureInfo.InvariantCulture); rootElement.AppendChild(xmlDS3PressureFull);
+                var pressureRules = ds3PressureSettings[device].OutputRules;
+                if (pressureRules.Length > 0)
+                    rootElement.AppendChild(DualShock3PressureXml.Write(m_Xdoc, pressureRules));
 
                 XmlNode xmlL2AD = m_Xdoc.CreateNode(XmlNodeType.Element, "L2AntiDeadZone", null); xmlL2AD.InnerText = l2ModInfo[device].antiDeadZone.ToString(); rootElement.AppendChild(xmlL2AD);
                 XmlNode xmlR2AD = m_Xdoc.CreateNode(XmlNodeType.Element, "R2AntiDeadZone", null); xmlR2AD.InnerText = r2ModInfo[device].antiDeadZone.ToString(); rootElement.AppendChild(xmlR2AD);
@@ -7229,6 +7253,8 @@ namespace DS4Windows
                 catch { missingSetting = true; }
 
                 int ds3Start = 0, ds3Full = 100;
+                ds3PressureSettings[device].OutputRules = DualShock3PressureXml.Read(
+                    m_Xdoc.SelectSingleNode("/" + rootname + "/" + DualShock3PressureXml.ElementName));
                 if (int.TryParse(m_Xdoc.SelectSingleNode("/" + rootname + "/DS3PressureStartPercent")?.InnerText,
                     NumberStyles.Integer, CultureInfo.InvariantCulture, out int parsedDS3Start)) ds3Start = parsedDS3Start;
                 if (int.TryParse(m_Xdoc.SelectSingleNode("/" + rootname + "/DS3PressureFullPercent")?.InnerText,

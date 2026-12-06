@@ -612,13 +612,13 @@
     <value>モニタリングサービスの提供</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>DS4 コントローラーサポート</value>
+    <value>DualShock 4 コントローラーサポート</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>DualSense コントローラのサポート</value>
+    <value>DualSense / Edge コントローラのサポート</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>JoyCon コントローラーサポート</value>
+    <value>Joy-Con コントローラーサポート</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Switch Pro Controller サポート</value>
@@ -672,7 +672,7 @@
     <value>Wake Up From Suspend</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>DS3 コントローラーサポート</value>
+    <value>DualShock 3 コントローラーサポート</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>他のマッパーが既定で複数のデバイスタイプ(Steam Input)のサポートを可能にしているため、DS4WindowsはデフォルトでDS4コントローラからの読書のサポートのみを有効にします。</value>
@@ -6972,5 +6972,60 @@ Backup : </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>リストで編集</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>コントローラーのマイクを Windows に転送</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>DS4Windows マイクのエンドポイントは Windows で開きます。</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>直接USBを使用するには、物理マイク DualSense を Windows 音声設定の入力で選択します。</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows は、USB DualSense オーディオに 4 つのチャンネルを使用します。前面のチャンネルは音を持ち、後ろのチャンネルはネイティブなハプティックを持ちます。</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows 二重入力を防ぐために物理コントローラを自動的に隠すことができます。 HidHide ドライバー遮蔽は、構成されたルールを適用します。 Windows使用する The HidHide マニュアルルールのためのクライアント設定</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>ラット DS4Windows 物理コントローラの隠すルールを管理し、 HidHide 必要に応じてドライバーを遮断する. これをオフにし、ルールを自分で管理する HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>コントローラのサポート設定は保存できませんでした。</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPERはすでに実行中です。</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>VIIPER を起動</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER には注意が必要です. 状態を確認するか、Install / Repair VIIPER を使用します。</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Running 接続不可</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>自動非表示 · オン</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>自動非表示 · オフ</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>HidHide ドライバーによる非表示 · オン</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>HidHide ドライバーによる非表示 · オフ</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>HidHide ドライバーによる非表示 · 取得不可</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>HidHide をインストールして、その構成クライアントを開きます。</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>HidHide 設定クライアントは見つかりませんでした。</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>オープン HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>マイク転送には VIIPER PlayStation オーディオインターフェイスが必要です。</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>マイク転送には VIIPER PlayStation オーディオインターフェイスが必要です。 Windows は依然として物理的な USB マイクを直接使用できます。</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>コントローラーが検出されませんでした。USB または Bluetooth で接続し、該当するコントローラーの種類が有効になっていることを確認してください。</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>選択したコントローラーのジャイロのキャリブレーションをやり直します。安定した面に置き、クリックしてから約5秒間動かさないでください。</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>ジャイロを調整する前に、コントローラーを接続して選択してください。</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>{0} のジャイロのキャリブレーションを開始しました。コントローラーを動かさないでください。</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>{0} のジャイロのキャリブレーションが完了しました。</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>{0} が切断されたため、ジャイロのキャリブレーションを中止しました。</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>{0} のジャイロのキャリブレーションが完了しませんでした。コントローラーを動かさずに再試行してください。</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>USB 製品名</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>この色を使用するには「適用」を選択してください。</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Moonlight/Sunshine 仮想コントローラ</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>初代 Nintendo Switch Pro コントローラーのサポートを有効にします。Switch 2 Pro は別の方法で検出されます。</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>コントローラーのサポートを自動で有効にする</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>認識された物理コントローラーの接続時にサポートを有効にします。手動で無効にした種類は無効のままです。</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>{0} が検出されました。DS4Windows で使用するには「デバイスオプション」でサポートを有効にしてください。</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>サポートを有効にする</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>閉じる</value>
   </data>
 </root>

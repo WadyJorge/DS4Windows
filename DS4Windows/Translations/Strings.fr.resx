@@ -624,13 +624,13 @@ Désactivé:
     <value>Activer le service de surveillance</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>Support manette DS4</value>
+    <value>Support manette DualShock 4</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>Support manette DualSense</value>
+    <value>Support manette DualSense / Edge</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>Support manette JoyCon</value>
+    <value>Support manette Joy-Con</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Support manette Switch Pro</value>
@@ -684,7 +684,7 @@ Désactivé:
     <value>Sortie de veille</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>Support manette DS3</value>
+    <value>Support manette DualShock 3</value>
   </data>
   <data name="AddWindowTitleRule" xml:space="preserve">
     <value>Ajoutez la règle du titre de fenêtre</value>
@@ -6995,5 +6995,60 @@ Le backup : </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Modifier dans la liste</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Transférer le micro de la manette vers Windows</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>Le point final du microphone DS4Windows est ouvert en Windows.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>Pour une utilisation directe par USB, sélectionnez le microphone DualSense physique sous Entrée dans les paramètres de son Windows.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows utilise quatre canaux pour l'audio USB DualSense. Les canaux avant portent du son et les canaux arrière portent des haptics natifs.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows peut masquer automatiquement les contrôleurs physiques pour empêcher une double entrée. HidHide Le masque des pilotes applique des règles configurées sur Windows. Utilisez le client de configuration HidHide pour les règles manuelles.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Lets DS4Windows gérer les règles de dissimulation pour les contrôleurs physiques et activer HidHide couverture du conducteur lorsque cela est nécessaire. Éteignez-le pour gérer vous-même les règles HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>Les paramètres de support du contrôleur ne pouvaient pas être enregistrés.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER est déjà en cours.</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Démarrer VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER nécessite une attention particulière. Vérifiez l'état ou utilisez Installation / Réparation VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>La connexion est indisponible</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Masquage automatique · activé</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Masquage automatique · désactivé</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>Masquage par le pilote HidHide · activé</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>Masquage par le pilote HidHide · désactivé</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>Masquage par le pilote HidHide · indisponible</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Installez HidHide pour ouvrir son client de configuration.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>Le client de configuration HidHide n'a pas pu être trouvé.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Ouverture HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>La transmission de microphone nécessite une interface audio VIIPER PlayStation.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>Le transfert de microphone nécessite une interface audio VIIPER PlayStation. Windows peut toujours utiliser le microphone USB physique directement.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>Aucune manette détectée. Connectez une manette en USB ou en Bluetooth et vérifiez que son type est activé.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>Relance l’étalonnage du gyroscope de la manette sélectionnée. Posez-la sur une surface stable et laissez-la immobile environ cinq secondes après avoir cliqué.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Connectez et sélectionnez une manette avant d’étalonner son gyroscope.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Étalonnage du gyroscope de {0} en cours. Laissez la manette immobile.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Étalonnage du gyroscope de {0} terminé.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>L’étalonnage du gyroscope s’est arrêté, car {0} a été déconnecté.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>L’étalonnage du gyroscope de {0} n’a pas abouti. Laissez la manette immobile et réessayez.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>Nom du produit USB</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Sélectionnez « Appliquer » pour utiliser cette couleur.</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Accepter les contrôleurs virtuels Moonlight/Sunshine</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Active la prise en charge de la manette Nintendo Switch Pro d’origine. La Switch 2 Pro est détectée séparément.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Activer automatiquement la prise en charge des manettes</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Active la prise en charge des manettes physiques reconnues lors de leur connexion. Les types désactivés manuellement restent désactivés.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>{0} détecté. Activez sa prise en charge dans « Options de périphérique » pour l’utiliser avec DS4Windows.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Activer la prise en charge</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Fermer</value>
   </data>
 </root>

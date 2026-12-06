@@ -610,13 +610,13 @@ A változások a kontroller csatlakoztatásakor lépnek életbe.</value>
     <value>Felügyeleti szolgáltatás lehetővé tétele</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>DS4 Controller támogatás</value>
+    <value>DualShock 4 Controller támogatás</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>DualSense vezérlő támogatás</value>
+    <value>DualSense / Edge vezérlő támogatás</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>JoyCon Controller támogatás</value>
+    <value>Joy-Con Controller támogatás</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Switch Pro Controller támogatás</value>
@@ -670,7 +670,7 @@ A változások a kontroller csatlakoztatásakor lépnek életbe.</value>
     <value>Felébredés a felfüggesztésből</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>DS3 Controller támogatás</value>
+    <value>DualShock 3 Controller támogatás</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>Mivel az egyéb mappers alapértelmezés szerint több eszköztípus támogatását teszik lehetővé (Steam Input), a DS4Windows alapértelmezés szerint csak a DS4 vezérlőktől származó olvasás támogatását teszi lehetővé. Itt megadhatja a más támogatott eszköztípusok mappertámogatását.</value>
@@ -6969,5 +6969,60 @@ A háttérben: </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Szerkesztés a listában</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>A vezérlő mikrofonjának továbbítása a Windowsba</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>A DS4Windows mikrofon végpontja Windows formátumban nyílik meg.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>A közvetlen USB-használathoz válassza ki a fizikai DualSense mikrofont a Windows Hangbeállítások beállítása alatt.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>A Windows négy csatornát használ az USB DualSense hangzáshoz. Az első csatornák hangot hordoznak, a hátsó csatornák pedig natív haptikát hordoznak.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows automatikusan elrejtheti a fizikai vezérlőket, hogy megakadályozza a kettős bemenetet. HidHide A vezető elrejtése a konfigurált szabályokat alkalmazza WindowsHasználd a HidHide konfigurációs kliens a kézi szabályokhoz.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Lettország DS4Windows a fizikai vezérlők rejtett szabályainak kezelése, és kapcsolja be HidHide ha szükséges. Kapcsolja ki ezt a funkciót a szabályok kezeléséhez HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>A vezérlő támogatási beállításait nem lehet menteni.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>A VIIPER már fut.</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>VIIPER indítása</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER figyelmet igényel. Ellenőrizze az állapotot, vagy használja az Install / Repair VIIPER lehetőséget.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Csatlakozás nem elérhető</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Automatikus elrejtés · be</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Automatikus elrejtés · ki</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>Elrejtés a HidHide illesztőprogrammal · be</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>Elrejtés a HidHide illesztőprogrammal · ki</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>Elrejtés a HidHide illesztőprogrammal · nem érhető el</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>A HidHide telepítése a konfigurációs kliens megnyitásához.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>A HidHide konfigurációs kliens nem található.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Nyitott HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>A mikrofon továbbításához egy VIIPER PlayStation audio interfészre van szükség.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>A mikrofon továbbításához VIIPER PlayStation audio interfészre van szükség. Windows még mindig közvetlenül használhatja a fizikai USB mikrofont.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>Nem észlelhető vezérlő. Csatlakoztass egy vezérlőt USB-n vagy Bluetooth-on, és ellenőrizd, hogy a típusa engedélyezve van-e.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>A kiválasztott vezérlő giroszkóp-kalibrálásának újraindítása. Helyezze stabil felületre, és kattintás után körülbelül öt másodpercig ne mozdítsa meg.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>A giroszkóp kalibrálása előtt csatlakoztasson és válasszon ki egy vezérlőt.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Megkezdődött a(z) {0} giroszkópjának kalibrálása. Tartsa mozdulatlanul a vezérlőt.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Befejeződött a(z) {0} giroszkópjának kalibrálása.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>A giroszkóp kalibrálása megszakadt, mert a(z) {0} levált.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>A(z) {0} giroszkópjának kalibrálása nem fejeződött be. Tartsa mozdulatlanul a vezérlőt, és próbálja újra.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>USB-terméknév</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>A szín használatához válassza az Alkalmaz lehetőséget.</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Moonlight/Sunshine virtuális vezérlők</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Engedélyezi az eredeti Nintendo Switch Pro vezérlő támogatását. A Switch 2 Pro észlelése külön történik.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Vezérlőtámogatás automatikus engedélyezése</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Csatlakozáskor engedélyezi a felismert fizikai vezérlők támogatását. A manuálisan letiltott típusok letiltva maradnak.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>A(z) {0} észlelve. A DS4Windowsban való használathoz engedélyezze a támogatását itt: „készülék opciók”.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Támogatás engedélyezése</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Bezárás</value>
   </data>
 </root>

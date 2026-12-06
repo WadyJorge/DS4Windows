@@ -1,8 +1,11 @@
-<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:DS4WinWPF.DS4Forms.Themes">
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:DS4WinWPF.DS4Forms.Themes"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:Double x:Key="AppDropDownHeight">34</sys:Double>
     <Style x:Key="AppInsetComboBoxStyle" TargetType="ComboBox">
         <Setter Property="local:InsetComboBox.Enabled" Value="True"/>
         <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
         <Setter Property="MinHeight" Value="32"/>
+        <Setter Property="Height" Value="{DynamicResource AppDropDownHeight}"/>
         <Setter Property="Padding" Value="11,4"/>
         <Setter Property="Background" Value="{DynamicResource RaisedBackgroundColor}"/>
         <Setter Property="Foreground" Value="{DynamicResource ForegroundColor}"/>
@@ -192,8 +195,8 @@
     </Style>
     <Style x:Key="AppInsetComboBoxItemStyle" TargetType="ComboBoxItem">
         <Setter Property="local:InsetComboBox.Enabled" Value="True"/>
-        <Setter Property="MinHeight" Value="32"/>
-        <Setter Property="Padding" Value="10,7"/>
+        <Setter Property="MinHeight" Value="{DynamicResource AppDropDownHeight}"/>
+        <Setter Property="Padding" Value="10,5"/>
         <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
         <Setter Property="VerticalContentAlignment" Value="Center"/>
         <Setter Property="Foreground" Value="{DynamicResource ForegroundColor}"/>
@@ -257,5 +260,10 @@
                 </ControlTemplate>
             </Setter.Value>
         </Setter>
+    </Style>
+    <Style x:Key="AppLegacyComboBoxItemStyle" TargetType="ComboBoxItem"
+           BasedOn="{StaticResource AppInsetComboBoxItemStyle}">
+        <Setter Property="MinHeight" Value="32"/>
+        <Setter Property="Padding" Value="10,7"/>
     </Style>
 </ResourceDictionary>

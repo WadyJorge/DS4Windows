@@ -145,6 +145,7 @@ namespace DS4Windows
         XboxOne,
         GenericJoystick,
         GameCube,
+        DualShock3,
     }
 
     public sealed partial class ViiperOutDevice : OutputDevice
@@ -1043,7 +1044,11 @@ namespace DS4Windows
         {
             ViiperDeviceStream stream = Volatile.Read(ref deviceStream);
             if (stream == null || !IsRuntimeConnected) throw new IOException("Virtual output is not active.");
-            var info = client.ReadControllerInfo(stream.BusId, stream.DevId);
+            // A live Xbox One USB/IP import owns the broker's retained
+            // descriptor lease. Use the identity accepted for this exact
+            // registration, including any per-registration serial and GIP ID.
+            var info = stream.DeviceLifetime.XboxOneControllerInfo ??
+                client.ReadControllerInfo(stream.BusId, stream.DevId);
             if (!ReferenceEquals(stream, Volatile.Read(ref deviceStream)) || !IsRuntimeConnected ||
                 info == null || info.Version != 1 || info.BusId != stream.BusId || info.DevId != stream.DevId)
                 throw new IOException("Virtual controller changed during snapshot.");
@@ -1624,7 +1629,7 @@ namespace DS4Windows
                     physicalIndex < Program.rootHub.DS4Controllers.Length ?
                         Program.rootHub.DS4Controllers[physicalIndex] as
                             Switch2RuntimeInputDevice : null;
-                if (switch2Target != null)
+                if (switch2Target is { IsInputOnly: false })
                 {
                     if (!switch2Target.TryGetFeedbackBinding(
                             out ulong deviceGeneration,
@@ -1922,10 +1927,16 @@ namespace DS4Windows
                         Program.rootHub.DS4Controllers.Length ?
                 Program.rootHub.DS4Controllers[physicalIndex] as
                     Switch2RuntimeInputDevice : null;
-            if (target == null)
+            if (target == null || target.IsInputOnly)
             {
                 return;
             }
+            ControllerFeedbackSource source = GetSwitch2VirtualFeedbackSource(viiperType);
+            // GameCube and DualShock 3 use the existing scalar feedback path.
+            // Generic Joystick has no motor output.
+            if (source == ControllerFeedbackSource.Invalid)
+                return;
+
             if (!target.TryGetFeedbackBinding(out ulong deviceGeneration,
                     out ulong transportGeneration))
             {
@@ -1933,7 +1944,20 @@ namespace DS4Windows
                     "The bound Switch 2 controller has no active, generation-authenticated feedback output lifetime.");
             }
 
-            ControllerFeedbackSource source = viiperType switch
+            if (!target.TryCreateVirtualFeedbackSession(source,
+                    deviceGeneration, transportGeneration,
+                    out Switch2VirtualFeedbackSession session))
+            {
+                throw new IOException(
+                    $"The bound Switch 2 controller rejected the {viiperType} feedback session.");
+            }
+
+            Interlocked.Exchange(ref switch2FeedbackSession, session)?
+                .TryRetire();
+        }
+
+        internal static ControllerFeedbackSource GetSwitch2VirtualFeedbackSource(
+            ViiperVirtualDeviceType type) => type switch
             {
                 ViiperVirtualDeviceType.Xbox360 =>
                     ControllerFeedbackSource.Xbox360VirtualDevice,
@@ -1947,18 +1971,6 @@ namespace DS4Windows
                     ControllerFeedbackSource.Switch2VirtualDevice,
                 _ => ControllerFeedbackSource.Invalid,
             };
-            if (source == ControllerFeedbackSource.Invalid ||
-                !target.TryCreateVirtualFeedbackSession(source,
-                    deviceGeneration, transportGeneration,
-                    out Switch2VirtualFeedbackSession session))
-            {
-                throw new IOException(
-                    $"The bound Switch 2 controller rejected the {viiperType} feedback session.");
-            }
-
-            Interlocked.Exchange(ref switch2FeedbackSession, session)?
-                .TryRetire();
-        }
 
         internal static string GetV5RawInputDeviceName(
             ViiperVirtualDeviceType type, bool audioOnlySidecar,
@@ -2799,7 +2811,15 @@ namespace DS4Windows
             microphoneInterfaceStateSignal.Set();
         }
 
-        public override void ConvertandSendReport(DS4State state, int device)
+        private readonly DualShock3PressureEvaluator dualShock3Pressure = new();
+
+        internal bool CompletesMacrosOnWrite => dualShock4InputQueue != null;
+
+        public override void ConvertandSendReport(DS4State state, int device) =>
+            ConvertandSendReport(state, device, default);
+
+        internal void ConvertandSendReport(DS4State state, int device,
+            MacroControllerReportProgress.Publication macroPublication)
         {
             bool usesXbox360EgressScheduler = UsesXbox360EgressScheduler();
             bool usesXboxOneEgressScheduler = UsesXboxOneEgressScheduler();
@@ -2896,8 +2916,10 @@ namespace DS4Windows
                 }
                 else
                 {
-                    QueueStatePacket(ViiperStatePacketBuilder.Build(viiperType,
-                        state, device));
+                    QueueStatePacket(viiperType == ViiperVirtualDeviceType.DualShock3
+                        ? DualShock3OutputReport.Build(state, device, dualShock3Pressure)
+                        : ViiperStatePacketBuilder.Build(viiperType, state, device),
+                        macroPublication: macroPublication);
                 }
             }
             catch (IOException ex)
@@ -3024,7 +3046,8 @@ namespace DS4Windows
                 type == OutContType.ViiperDualSenseEdge ||
                 type == OutContType.ViiperSwitch2Pro ||
                 type == OutContType.ViiperGenericJoystick ||
-                type == OutContType.ViiperGameCube;
+                type == OutContType.ViiperGameCube ||
+                type == OutContType.ViiperDS3;
         }
 
         public static bool SupportsVirtualMicrophone(OutContType type)
@@ -3033,7 +3056,8 @@ namespace DS4Windows
                 .SupportsVirtualMicrophoneOutput(type);
         }
 
-        private void QueueStatePacket(byte[] data, bool reset = false)
+        private void QueueStatePacket(byte[] data, bool reset = false,
+            MacroControllerReportProgress.Publication macroPublication = default)
         {
             long queuedAt = Stopwatch.GetTimestamp();
             RecordStateQueued(queuedAt);
@@ -3043,7 +3067,7 @@ namespace DS4Windows
                 if (dualShock4InputQueue != null)
                 {
                     if (reset) dualShock4InputQueue.Clear();
-                    if (dualShock4InputQueue.Publish(data, queuedAt))
+                    if (dualShock4InputQueue.Publish(data, queuedAt, macroPublication))
                         Interlocked.Increment(ref replacedPendingPacketCount);
                 }
                 else
@@ -6939,6 +6963,9 @@ namespace DS4Windows
             {
                 return;
             }
+            if (viiperType != ViiperVirtualDeviceType.XboxOne &&
+                device is Switch2RuntimeInputDevice { IsInputOnly: true })
+                return;
             // A base virtual persona does not change the physical Edge's
             // interpretation of its configuration bits. Apply the same atomic
             // guard to that cross-model path before any scalar fallback.
@@ -7010,6 +7037,17 @@ namespace DS4Windows
                             lightFast, deviceIndex);
                         ApplyGameRumbleTriggerVibration(device, deviceIndex,
                             lightFast, heavySlow);
+                    }
+                    break;
+
+                case ViiperVirtualDeviceType.DualShock3:
+                    if (feedbackLength == 2)
+                    {
+                        // The VIIPER DualShock 3 stream sends the big motor first.
+                        byte heavySlow = feedback[0];
+                        byte lightFast = feedback[1];
+                        Program.rootHub.SetDevRumble(device, heavySlow, lightFast, deviceIndex);
+                        ApplyGameRumbleTriggerVibration(device, deviceIndex, lightFast, heavySlow);
                     }
                     break;
 
@@ -7985,6 +8023,11 @@ namespace DS4Windows
             {
                 return false;
             }
+
+            // Keep the authorized broker feedback stream synchronized without
+            // writing rumble to an input-only controller.
+            if (device is Switch2RuntimeInputDevice { IsInputOnly: true })
+                return true;
 
             // This publishes to the existing sole physical output owner; it
             // does not perform or acknowledge a hardware HID flush.
@@ -10948,7 +10991,8 @@ namespace DS4Windows
                         busId, request.Identity.VendorId, request.Identity.ProductId);
                 lifetime = new ViiperVirtualDeviceLifetime(registration,
                     value => RemoveAuthorizedXboxOneRegistration(value,
-                        value.RemovalResponseTimeoutMilliseconds));
+                        value.RemovalResponseTimeoutMilliseconds),
+                    ControllerInfo.CaptureXboxOneIdentity(registration, request));
                 stream = OpenStream(busId, registration.DevId, -1, lifetime);
                 return stream;
             }
@@ -12475,9 +12519,11 @@ namespace DS4Windows
         private int disposed;
 
         internal ViiperVirtualDeviceLifetime(XboxOneAuthorizedRegistrationV1 registration,
-            Func<XboxOneAuthorizedRegistrationV1, bool> removeXboxOne)
+            Func<XboxOneAuthorizedRegistrationV1, bool> removeXboxOne,
+            ViiperControllerInfoV1 controllerInfo = null)
         {
             XboxOneRegistration = registration ?? throw new ArgumentNullException(nameof(registration));
+            XboxOneControllerInfo = controllerInfo;
             this.removeXboxOne = removeXboxOne ?? throw new ArgumentNullException(nameof(removeXboxOne));
             xboxOneCleanupDone = new TaskCompletionSource<bool>(
                 TaskCreationOptions.RunContinuationsAsynchronously);
@@ -12487,6 +12533,7 @@ namespace DS4Windows
         }
 
         internal XboxOneAuthorizedRegistrationV1 XboxOneRegistration { get; }
+        internal ViiperControllerInfoV1 XboxOneControllerInfo { get; }
 
         internal XboxOneActivationRequest BeginXboxOneActivationRequest()
         {
@@ -13432,6 +13479,7 @@ namespace DS4Windows
                     "dualsenseedgecombinedaudioduplexv5",
                 ViiperVirtualDeviceType.Switch2Pro => "ns2pro",
                 ViiperVirtualDeviceType.GameCube => "ns2gamecube",
+                ViiperVirtualDeviceType.DualShock3 => "dualshock3",
                 _ => throw new ArgumentOutOfRangeException(nameof(type)),
             };
         }
@@ -13440,7 +13488,7 @@ namespace DS4Windows
         {
             return type switch
             {
-                ViiperVirtualDeviceType.Xbox360 => 2,
+                ViiperVirtualDeviceType.Xbox360 or ViiperVirtualDeviceType.DualShock3 => 2,
                 ViiperVirtualDeviceType.GenericJoystick => 0,
                 ViiperVirtualDeviceType.XboxOne =>
                     ControllerFeedbackFrame.SerializedLength,
@@ -13464,6 +13512,7 @@ namespace DS4Windows
                 ViiperVirtualDeviceType.DualSenseEdge => DualSensePacketSize,
                 ViiperVirtualDeviceType.Switch2Pro => Switch2EgressState.WireSize,
                 ViiperVirtualDeviceType.GameCube => Switch2EgressState.GameCubeWireSize,
+                ViiperVirtualDeviceType.DualShock3 => DualShock3OutputReport.Size,
                 _ => throw new ArgumentOutOfRangeException(nameof(type)),
             };
         }
@@ -13479,6 +13528,7 @@ namespace DS4Windows
                 ViiperVirtualDeviceType.Xbox360 => BuildXbox360(state, device),
                 ViiperVirtualDeviceType.XboxOne => BuildXboxOne(state, device),
                 ViiperVirtualDeviceType.DualShock4 => BuildDualShock4(state, device),
+                ViiperVirtualDeviceType.DualShock3 => DualShock3OutputReport.Build(state, device),
                 ViiperVirtualDeviceType.DualSense or ViiperVirtualDeviceType.DualSenseEdge => BuildDualSense(state, device, type),
                 ViiperVirtualDeviceType.Switch2Pro or ViiperVirtualDeviceType.GameCube =>
                     BuildSwitch2Packet(state, device, type == ViiperVirtualDeviceType.GameCube),

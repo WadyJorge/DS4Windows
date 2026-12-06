@@ -1216,96 +1216,32 @@ namespace DS4WinWPF.DS4Forms.ViewModels
             set => tempBtPollRate = value;
         }
 
-        public int ControllerTypeIndex
+        public IReadOnlyList<OutputControllerChoice> OutputControllerChoices => OutputControllerChoice.All;
+
+        private OutContType StoredOutputController
         {
             get
             {
-                int type = 0;
-                switch (Global.OutContType[device].Normalize())
-                {
-                    case OutContType.ViiperDS4:
-                        type = 0;
-                        break;
-
-                    case OutContType.ViiperX360:
-                        type = 1;
-                        break;
-
-                    case OutContType.ViiperDualSense:
-                        type = 2;
-                        break;
-
-                    case OutContType.ViiperDualSenseEdge:
-                        type = 3;
-                        break;
-
-                    case OutContType.ViiperSwitch2Pro:
-                        type = 4;
-                        break;
-
-                    case OutContType.ViiperGameCube:
-                        type = 6;
-                        break;
-
-                    case OutContType.ViiperGenericJoystick:
-                        type = 7;
-                        break;
-
-                    case OutContType.ViiperXboxOne:
-                        type = 5;
-                        break;
-
-                    default: break;
-                }
-
-                return type;
+                OutContType type = ContType.Normalize();
+                return ViiperSetupManager.IsViiperOutputType(type) ? type : OutContType.ViiperDS4;
             }
         }
 
-        private int tempControllerIndex;
-        public int TempControllerIndex
+        private OutContType tempConType;
+        public OutContType TempConType
         {
-            get => tempControllerIndex; set
+            get => tempConType;
+            set
             {
-                if (!ApplyTemporaryOutputControllerSelection(device,
-                    ref tempControllerIndex, value))
-                {
+                OutContType type = value.Normalize();
+                if (tempConType == type || !ViiperSetupManager.IsViiperOutputType(type))
                     return;
-                }
 
+                tempConType = type;
+                Global.outDevTypeTemp[device] = type;
                 RaiseControllerMicrophoneUiStateChanged();
                 ShowDualSenseGyroDeadbandChanged?.Invoke(this, EventArgs.Empty);
             }
-        }
-
-        internal static bool ApplyTemporaryOutputControllerSelection(int device,
-            ref int currentIndex, int requestedIndex)
-        {
-            if (currentIndex == requestedIndex)
-            {
-                return false;
-            }
-
-            currentIndex = requestedIndex;
-            Global.outDevTypeTemp[device] =
-                GetOutputControllerType(requestedIndex);
-            return true;
-        }
-
-        internal static OutContType GetOutputControllerType(int controllerIndex)
-        {
-            return controllerIndex switch
-            {
-                0 => OutContType.ViiperDS4,
-                1 => OutContType.ViiperX360,
-                2 => OutContType.ViiperDualSense,
-                3 => OutContType.ViiperDualSenseEdge,
-                4 => OutContType.ViiperSwitch2Pro,
-                5 => OutContType.ViiperXboxOne,
-                6 => OutContType.ViiperGameCube,
-                7 => OutContType.ViiperGenericJoystick,
-                _ => OutContType.ViiperX360,
-            };
         }
 
         private System.Collections.Generic.IReadOnlyList<JoystickButtonAssignment> joystickButtonAssignments;
@@ -1363,10 +1299,13 @@ namespace DS4WinWPF.DS4Forms.ViewModels
             JoystickCombinedTriggersChanged, JoystickButtonTriggersChanged, JoystickInvertLeftChanged, JoystickInvertRightChanged,
             JoystickInvertCombinedChanged, JoystickButtonThresholdChanged;
 
-        public OutContType TempConType =>
-            GetOutputControllerType(tempControllerIndex);
-
         public bool ShowDualSenseGyroDeadband => TempConType == OutContType.ViiperDualSense;
+
+        internal DualShock3PressureRule[] DualShock3PressureRules
+        {
+            get => Global.store.ds3PressureSettings[device].OutputRules;
+            set => Global.store.ds3PressureSettings[device].OutputRules = value;
+        }
         public event EventHandler ShowDualSenseGyroDeadbandChanged;
 
         public int DualSenseGyroDeadband
@@ -4517,7 +4456,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                         physicalControllerVendorId,
                         physicalControllerProductId);
             funcDevNum = device < ControlService.CURRENT_DS4_CONTROLLER_LIMIT ? device : 0;
-            tempControllerIndex = ControllerTypeIndex;
+            tempConType = StoredOutputController;
             Global.outDevTypeTemp[device] = OutContType.ViiperX360;
             tempBtPollRate = Global.BTPollRate[device];
             TempAutomaticBTPollRate = Global.AutomaticBTPollRate[device];
@@ -4527,10 +4466,10 @@ namespace DS4WinWPF.DS4Forms.ViewModels
 
             /*ImageSourceConverter sourceConverter = new ImageSourceConverter();
             ImageSource temp = sourceConverter.
-                ConvertFromString($"{Global.ASSEMBLY_RESOURCE_PREFIX}component/Resources/rainbowCCrop.png") as ImageSource;
+                ConvertFromString($"{Global.ASSEMBLY_RESOURCE_PREFIX}component/Resources/Editors/Color/HueWheelCropped.png") as ImageSource;
             lightbarImgBrush.ImageSource = temp.Clone();
             */
-            Uri tempResourceUri = new Uri($"{Global.ASSEMBLY_RESOURCE_PREFIX}component/Resources/rainbowCCrop.png");
+            Uri tempResourceUri = new Uri($"{Global.ASSEMBLY_RESOURCE_PREFIX}component/Resources/Editors/Color/HueWheelCropped.png");
             BitmapImage tempBitmap = new BitmapImage();
             tempBitmap.BeginInit();
             // Needed for some systems not using the System default color profile
@@ -5149,7 +5088,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                 CreateIrGyroButtonChoices(left: false, deadzone: true);
             Switch2JoyConRightIrGyroDampeningButtonChoices =
                 CreateIrGyroButtonChoices(left: false, deadzone: false);
-            tempControllerIndex = ControllerTypeIndex;
+            tempConType = StoredOutputController;
             Global.outDevTypeTemp[device] = Global.OutContType[device];
             tempBtPollRate = Global.BTPollRate[device];
             TempAutomaticBTPollRate = Global.AutomaticBTPollRate[device];

@@ -624,13 +624,13 @@ Liikuntarajoitteinen:
     <value>Ota Valvontapalvelu Käyttöön</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>DS4-Ohjaintuki</value>
+    <value>DualShock 4-Ohjaintuki</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>DualSense-Ohjaimen Tuki</value>
+    <value>DualSense / Edge-Ohjaimen Tuki</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>JoyCon-Ohjaintuki</value>
+    <value>Joy-Con-Ohjaintuki</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Switch Pro-Ohjaimen Tuki</value>
@@ -696,7 +696,7 @@ Liikuntarajoitteinen:
     <value>Suositeltava. Lähettää rumblia, muunnettua DualSense-haptistia, yhteensopivia adaptiivisia käynnistysvaikutuksia ja ohjaimen valaistusta peleistä liitetylle fyysiselle ohjaimelle. Sammuta tämä vain, kun ohjain ei voi vastaanottaa tulosta; sen poistaminen käytöstä poistaa pelivastevaikutukset. Yhdistä ohjain uudelleen tämän asetuksen muuttamisen jälkeen.</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>DS3 ohjaimen tuki</value>
+    <value>DualShock 3 ohjaimen tuki</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>Koska muut karttaohjelmat tukevat oletusarvoisesti useita laitetyyppejä (Steam Input), DS4Windows tukee vain lukemista DS4-ohjaimista oletusarvoisesti. Voit määrittää karttaohjelmien tuen muille tuetuille laitetyypeille täältä.</value>
@@ -6995,5 +6995,60 @@ Varmuuskopiointi : </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Muokkaa luettelossa</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Välitä peliohjaimen mikrofoniin tuleva ääni Windowsiin</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>Mikrofonin päätepiste DS4Windows on avoinna Windows -muodossa.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>Suoraan USB-käyttöön valitse fyysinen DualSense mikrofoni Windows Äänen asetusten Sisääntulo -kohdassa.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows käyttää neljää kanavaa USB DualSense -ääniin. Edessä olevat kanavat sisältävät äänen ja takana olevat kanavat sisältävät alkuperäisen haptikon.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows voi automaattisesti piilottaa fyysiset ohjaimet kaksinkertaisen syöttön estämiseksi. HidHide Kuljettajan peittäminen soveltaa konfiguroituja sääntöjä WindowsKäytä sitä HidHide Manuaalisten sääntöjen konfigurointi.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Lettiä DS4Windows hallitse fyysisten ohjainten piilottamista koskevia sääntöjä ja kytke HidHide kuljettajan peittäminen tarvittaessa. Sammuta tämä, jotta voit hallita sääntöjä itse HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>Ohjaimen tukiasetuksia ei voitu tallentaa.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER on jo käynnissä</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Käynnistä VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER vaatii huomiota. Tarkista tilan tai käytä asennus / korjaus VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Käynnissä oleva yhteys ei ole käytettävissä</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Automaattinen piilotus · käytössä</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Automaattinen piilotus · pois käytöstä</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>HidHide-ohjaimen piilotus · käytössä</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>HidHide-ohjaimen piilotus · pois käytöstä</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>HidHide-ohjaimen piilotus · ei saatavilla</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Asenna HidHide avaamaan sen konfigurointiasiakas.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>HidHide konfiguraatiokäyttäjää ei löytynyt.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Avaa HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>Mikrofonin lähettämiseen tarvitaan VIIPER PlayStation ääniliitäntä.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>Mikrofonin lähettäminen vaatii VIIPER PlayStation ääniliitännän. Windows voi silti käyttää fyysistä USB-mikrofonia suoraan.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>Ohjaimia ei havaittu. Liitä ohjain USB:n tai Bluetoothin kautta ja varmista, että sen tyyppi on otettu käyttöön.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>Käynnistä valitun ohjaimen gyroskoopin kalibrointi uudelleen. Aseta ohjain vakaalle alustalle ja pidä se paikallaan noin viisi sekuntia napsauttamisen jälkeen.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Yhdistä ja valitse ohjain ennen gyroskoopin kalibrointia.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Ohjaimen {0} gyroskoopin kalibrointi alkoi. Pidä ohjain paikallaan.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Ohjaimen {0} gyroskoopin kalibrointi valmistui.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>Gyroskoopin kalibrointi keskeytyi, koska ohjaimen {0} yhteys katkesi.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>Ohjaimen {0} gyroskoopin kalibrointi ei valmistunut. Pidä ohjain paikallaan ja yritä uudelleen.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>USB-tuotteen nimi</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Käytä tätä väriä valitsemalla Käytä.</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Hyväksy Moonlight / Sunshine virtuaaliset ohjaimet</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Ottaa alkuperäisen Nintendo Switch Pro -ohjaimen tuen käyttöön. Switch 2 Pro tunnistetaan erikseen.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Ota ohjaintuki käyttöön automaattisesti</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Ottaa tunnistettujen fyysisten ohjainten tuen käyttöön yhdistettäessä. Käsin poistetut ohjaintyypit pysyvät poissa käytöstä.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>{0} tunnistettu. Ota tuki käyttöön kohdassa ”Laitteen Asetukset”, jotta voit käyttää ohjainta DS4Windowsissa.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Ota tuki käyttöön</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Sulje</value>
   </data>
 </root>

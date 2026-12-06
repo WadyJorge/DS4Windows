@@ -63,20 +63,6 @@ namespace DS4WinWPF.DS4Forms.ViewModels
         public bool IsCritical => Percent is >= 0 and <= 10;
     }
 
-    public sealed class OverviewOutputControllerChoice
-    {
-        public OverviewOutputControllerChoice(string name, OutContType type, bool isEnabled = true)
-        {
-            Name = name;
-            Type = type;
-            IsEnabled = isEnabled;
-        }
-
-        public string Name { get; }
-        public OutContType Type { get; }
-        public bool IsEnabled { get; }
-    }
-
     public sealed class QuickProfileSettingChangedEventArgs : EventArgs
     {
         public QuickProfileSettingChangedEventArgs(int deviceIndex,
@@ -129,18 +115,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
 
         public event EventHandler ControllerColChanged;
 
-        public IReadOnlyList<OverviewOutputControllerChoice> OutputControllerChoices { get; } =
-            new List<OverviewOutputControllerChoice>
-            {
-                new("Xbox 360", OutContType.ViiperX360),
-                new("Xbox One / Series", OutContType.ViiperXboxOne),
-                new("DualShock 4", OutContType.ViiperDS4),
-                new("DualSense", OutContType.ViiperDualSense),
-                new("DualSense Edge", OutContType.ViiperDualSenseEdge),
-                new("Switch 2 Pro", OutContType.ViiperSwitch2Pro),
-                new("GameCube Controller", OutContType.ViiperGameCube),
-                new("Generic Joystick", OutContType.ViiperGenericJoystick),
-            };
+        public IReadOnlyList<OutputControllerChoice> OutputControllerChoices => OutputControllerChoice.All;
 
         private CompositeDeviceModel selectedController;
         private ControllerDiscoveryProgress overviewDiscoveryProgress;
@@ -195,6 +170,8 @@ namespace DS4WinWPF.DS4Forms.ViewModels
         public event EventHandler SelectedControllerSupportsMicrophoneChanged;
         public event EventHandler MicrophoneAvailabilityTextChanged;
         public event EventHandler MicrophoneInputHelpChanged;
+        public event EventHandler SelectedControllerShowsDirectUsbAudioHelpChanged;
+        public event EventHandler VirtualMicrophoneOpenChanged;
         public event EventHandler ShowMicrophoneAvailabilityMessageChanged;
         public event EventHandler CanChangeMicrophoneInputChanged;
         public event EventHandler MicrophoneLevelControlsEnabledChanged;
@@ -290,6 +267,11 @@ namespace DS4WinWPF.DS4Forms.ViewModels
             ControllerUiCapabilities.ForDevice(selectedController.Device).
                 ShowSwitch2UsbHeadsetHelp;
 
+        public bool SelectedControllerShowsDirectUsbAudioHelp => HasValidSelectedDevice &&
+            ControllerUiCapabilities.ForDevice(selectedController.Device).ShowsDirectUsbAudioHelp;
+
+        public bool VirtualMicrophoneOpen => lastRuntimeSnapshot.VirtualMicrophoneOpen;
+
         private bool HasEditableControllerAudio =>
             HasSelectedProfile && SelectedControllerSupportsAudio;
 
@@ -375,7 +357,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
             {
                 if (!HasSelectedProfile) return "Not configured";
                 OutContType selectedType = SelectedOutputController;
-                foreach (OverviewOutputControllerChoice choice in OutputControllerChoices)
+                foreach (OutputControllerChoice choice in OutputControllerChoices)
                 {
                     if (choice.Type == selectedType)
                     {
@@ -844,6 +826,8 @@ namespace DS4WinWPF.DS4Forms.ViewModels
             {
                 HeadsetOnlyAudioChanged?.Invoke(this, EventArgs.Empty);
             }
+            if (previous.VirtualMicrophoneOpen != snapshot.VirtualMicrophoneOpen)
+                VirtualMicrophoneOpenChanged?.Invoke(this, EventArgs.Empty);
             if (previous.MicrophoneEnabled != snapshot.MicrophoneEnabled)
             {
                 MicrophoneInputEnabledChanged?.Invoke(this, EventArgs.Empty);
@@ -914,6 +898,8 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                 EventArgs.Empty);
             MicrophoneAvailabilityTextChanged?.Invoke(this, EventArgs.Empty);
             MicrophoneInputHelpChanged?.Invoke(this, EventArgs.Empty);
+            SelectedControllerShowsDirectUsbAudioHelpChanged?.Invoke(this, EventArgs.Empty);
+            VirtualMicrophoneOpenChanged?.Invoke(this, EventArgs.Empty);
             ShowMicrophoneAvailabilityMessageChanged?.Invoke(this,
                 EventArgs.Empty);
             CanChangeMicrophoneInputChanged?.Invoke(this, EventArgs.Empty);
@@ -978,13 +964,17 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                             ControllerRuntimeLaneState.NotRequired,
                             global::DS4Windows.UiText.Get("virtual controller")));
 
+            bool virtualMicOpen = HasValidSelectedDevice && MicrophoneInputEnabled &&
+                controlService?.GetPlayStationFeatureOutput(selectedController.DevIndex) is
+                    { SupportsActiveVirtualMicrophone: true, IsVirtualMicrophoneInterfaceActive: true };
+
             return new OverviewRuntimeSnapshot(CurrentProfileName,
                 SelectedControllerConnection, SelectedControllerLatency,
                 SelectedControllerBattery, SelectedOutputController,
                 HapticStrengthPercent, SpeakerOutputEnabled,
                 HeadsetOnlyAudio, ControllerAudioRoute, ControllerAudioSourceId,
                 AudioHapticsSpeakerOverrideActive, MicrophoneInputEnabled,
-                SpeakerVolumePercent,
+                virtualMicOpen, SpeakerVolumePercent,
                 HeadphoneVolumePercent, SpeakerCompressionIndex,
                 SpeakerBassBoostDb, MicrophoneVolumePercent,
                 MicrophoneNoiseSuppressionIndex, startupStatus);
@@ -998,7 +988,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                 bool speakerEnabled, bool headsetOnlyAudio, int controllerAudioRoute,
                 string controllerAudioSourceId,
                 bool audioHapticsSpeakerOverrideActive,
-                bool microphoneEnabled,
+                bool microphoneEnabled, bool virtualMicrophoneOpen,
                 int speakerVolume, int headphoneVolume,
                 int speakerCompression, int speakerBassBoost,
                 int microphoneVolume, int microphoneNoiseSuppression,
@@ -1018,6 +1008,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                 AudioHapticsSpeakerOverrideActive =
                     audioHapticsSpeakerOverrideActive;
                 MicrophoneEnabled = microphoneEnabled;
+                VirtualMicrophoneOpen = virtualMicrophoneOpen;
                 SpeakerVolume = speakerVolume;
                 HeadphoneVolume = headphoneVolume;
                 SpeakerCompression = speakerCompression;
@@ -1039,6 +1030,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
             public string ControllerAudioSourceId { get; }
             public bool AudioHapticsSpeakerOverrideActive { get; }
             public bool MicrophoneEnabled { get; }
+            public bool VirtualMicrophoneOpen { get; }
             public int SpeakerVolume { get; }
             public int HeadphoneVolume { get; }
             public int SpeakerCompression { get; }

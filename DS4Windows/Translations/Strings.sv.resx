@@ -612,13 +612,13 @@ Exempel: whyme_DS4Windows</value>
     <value>Möjliggör övervakningstjänst</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>Stöd för DS4 Controller</value>
+    <value>Stöd för DualShock 4 Controller</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>DualSense Controller Stöd</value>
+    <value>DualSense / Edge Controller Stöd</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>Stöd för JoyCon Controller</value>
+    <value>Stöd för Joy-Con Controller</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Stöd för Switch Pro Controller</value>
@@ -672,7 +672,7 @@ Exempel: whyme_DS4Windows</value>
     <value>Vaknar upp från suspensionen</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>DS3 Controller Stöd</value>
+    <value>DualShock 3 Controller Stöd</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>På grund av att andra mappers kan stödja flera enhetstyper som standard (Steam Input) aktiverar DS4Windows endast stöd för läsning från DS4-kontroller som standard. Du kan ange mappersupport för andra typer av enheter som stöds här.</value>
@@ -6971,5 +6971,60 @@ och backup: </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Redigera i listan</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Vidarebefordra handkontrollens mikrofon till Windows</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>Mikrofonändpunkten DS4Windows är öppen i Windows.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>För direkt USB-användning väljer du den fysiska DualSense mikrofonen under Inmatning i Windows Ljudinställningar.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows använder fyra kanaler för USB DualSense-ljud. De främre kanalerna bär ljud och de bakre kanalerna bär inbyggd haptik.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows kan automatiskt dölja fysiska styrenheter för att förhindra dubbel inmatning. HidHide förarmaskning tillämpar konfigurerade regler över Windows. Använd konfigurationsklienten HidHide för manuella regler.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Lets DS4Windows hantera dolda regler för fysiska kontroller och slå på HidHide dölja föraren när det behövs. Stäng av den här för att hantera reglerna själv i HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>Inställningar för kontrollersupport kunde inte sparas.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER är redan igång.</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Starta VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER behöver uppmärksamhet. Kontrollera status eller använd Installera / Reparera VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Körning · Anslutning otillgänglig</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Automatisk döljning · på</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Automatisk döljning · av</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>Döljning via HidHide-drivrutinen · på</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>Döljning via HidHide-drivrutinen · av</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>Döljning via HidHide-drivrutinen · otillgänglig</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Installera HidHide för att öppna konfigurationsklienten.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>Konfigurationsklienten HidHide kunde inte hittas.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Öppna HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>Mikrofonöverföring behöver ett VIIPER PlayStation ljudgränssnitt.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>Mikrofonöverföring behöver ett VIIPER PlayStation ljudgränssnitt. Windows kan fortfarande använda den fysiska USB-mikrofonen direkt.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>Inga handkontroller hittades. Anslut en handkontroll via USB eller Bluetooth och kontrollera att typen är aktiverad.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>Starta om gyrokalibreringen för den valda handkontrollen. Lägg den på ett stabilt underlag och låt den ligga stilla i ungefär fem sekunder efter klicket.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Anslut och välj en handkontroll innan du kalibrerar gyrot.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Gyrokalibrering startad för {0}. Håll handkontrollen stilla.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Gyrokalibrering slutförd för {0}.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>Gyrokalibreringen avbröts eftersom {0} kopplades från.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>Gyrokalibreringen för {0} slutfördes inte. Håll handkontrollen stilla och försök igen.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>USB-produktnamn</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Välj Verkställ för att använda den här färgen.</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Acceptera Moonlight / Sunshine virtuella styrenheter</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Aktiverar stöd för den ursprungliga Nintendo Switch Pro-handkontrollen. Switch 2 Pro identifieras separat.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Aktivera stöd för handkontroller automatiskt</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Aktiverar stöd för identifierade fysiska handkontroller när de ansluts. Typer som du inaktiverar manuellt förblir inaktiverade.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>{0} upptäckt. Aktivera stöd under ”Enhetsalternativ” för att använda handkontrollen med DS4Windows.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Aktivera stöd</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Stäng</value>
   </data>
 </root>

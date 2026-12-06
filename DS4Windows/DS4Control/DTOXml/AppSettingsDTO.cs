@@ -151,6 +151,9 @@ namespace DS4WinWPF.DS4Control.DTOXml
             set => MinimizeToTaskbar = XmlDataUtilities.StrToBool(value);
         }
 
+        [XmlElement("MacroEditorBounds")]
+        public MacroEditorWindowBounds MacroEditorBounds { get; set; }
+
         [XmlElement("formWidth")]
         public int FormWidth { get; set; } = BackingStore.DEFAULT_FORM_WIDTH;
 
@@ -989,6 +992,7 @@ namespace DS4WinWPF.DS4Control.DTOXml
             StartMinimized = source.startMinimized;
             MinimizeToTaskbar = source.minToTaskbar;
             ProcessPriority = source.processPriority;
+            MacroEditorBounds = source.macroEditorBounds;
             FormWidth = source.formWidth;
             FormHeight = source.formHeight;
             FormLocationX = source.formLocationX;
@@ -1064,6 +1068,8 @@ namespace DS4WinWPF.DS4Control.DTOXml
 
             DeviceOptions = new InputDeviceOptions()
             {
+                AutomaticallyEnableControllerSupport = source.deviceOptions.AutomaticallyEnableControllerSupport,
+                ManuallyDisabledSupport = source.deviceOptions.ManuallyDisabledSupport,
                 DS4SupportSettings = new DS4SupportSettingsGroup()
                 {
                     Enabled = source.deviceOptions.DS4DeviceOpts.Enabled,
@@ -1118,6 +1124,7 @@ namespace DS4WinWPF.DS4Control.DTOXml
             destination.startMinimized = StartMinimized;
             destination.minToTaskbar = MinimizeToTaskbar;
             destination.processPriority = ProcessPriority;
+            destination.macroEditorBounds = MacroEditorBounds?.IsValid == true ? MacroEditorBounds : null;
             destination.formWidth = FormWidth;
             destination.formHeight = FormHeight;
             destination.formLocationX = FormLocationX;
@@ -1210,6 +1217,10 @@ namespace DS4WinWPF.DS4Control.DTOXml
             }
 
             destination.deviceOptions.DS4DeviceOpts.Enabled = DeviceOptions.DS4SupportSettings.Enabled;
+            destination.deviceOptions.AutomaticallyEnableControllerSupport = DeviceOptions.AutomaticallyEnableControllerSupport;
+            destination.deviceOptions.ManuallyDisabledSupport = DeviceOptions.ManuallyDisabledSupport < 0
+                ? (int)DeviceOptions.GetLegacyExplicitOptOuts()
+                : DeviceOptions.ManuallyDisabledSupport;
             destination.deviceOptions.DualSenseOpts.Enabled = DeviceOptions.DualSenseSupportSettings.Enabled;
             destination.deviceOptions.SwitchProDeviceOpts.Enabled = DeviceOptions.SwitchProSupportSettings.Enabled;
             destination.deviceOptions.GameCubeDeviceOpts.Enabled = DeviceOptions.GameCubeSupportSettings.Enabled;
@@ -1268,6 +1279,15 @@ namespace DS4WinWPF.DS4Control.DTOXml
 
     public class InputDeviceOptions
     {
+        public bool AutomaticallyEnableControllerSupport { get; set; }
+        public int ManuallyDisabledSupport { get; set; } = -1;
+
+        // Older settings stored only the effective checkbox values. The
+        // normally enabled families can still retain a saved opt-out.
+        internal ControllerSupportFamily GetLegacyExplicitOptOuts() =>
+            (DS4SupportSettings.Enabled ? ControllerSupportFamily.None : ControllerSupportFamily.DualShock4) |
+            (DualSenseSupportSettings.Enabled ? ControllerSupportFamily.None : ControllerSupportFamily.DualSense);
+
         public DS4SupportSettingsGroup DS4SupportSettings
         {
             get; set;

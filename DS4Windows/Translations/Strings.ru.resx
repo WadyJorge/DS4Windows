@@ -517,13 +517,13 @@
     <value>Проверять каждые</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>Поддержка контроллера DS4</value>
+    <value>Поддержка контроллера DualShock 4</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>Поддержка контроллера DualSense</value>
+    <value>Поддержка контроллера DualSense / Edge</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>Поддержка контроллера JoyCon</value>
+    <value>Поддержка контроллера Joy-Con</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Поддержка контроллера Switch Pro</value>
@@ -577,7 +577,7 @@
     <value>Пробуждение от режима ожидания</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>Поддержка контроллера DS3</value>
+    <value>Поддержка контроллера DualShock 3</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>Из-за того, что другие мапперы по умолчанию поддерживают использование нескольких типов устройств (Steam Input), DS4Windows по умолчанию активирует поддержку только для чтения с контроллеров DS4. Вы можете указать поддержку маппера для других поддерживаемых типов устройств здесь. Будьте осторожны при использовании DS4Windows с возможным одновременным запуском других мапперов.</value>
@@ -7009,5 +7009,60 @@
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Редактировать в списке</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Передавать звук с микрофона геймпада в Windows</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>Конечная точка микрофона DS4Windows открывается в Windows.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>Для прямого использования USB выберите физический микрофон DualSense в разделе Ввод в настройках звука Windows.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows использует четыре канала для звука USB DualSense. Передние каналы несут звук, а задние каналы несут врожденные хаптики.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows может автоматически скрывать физические контроллеры для предотвращения двойного ввода. HidHide прикрытие водителя применяет конфигурированные правила через WindowsИспользуйте его HidHide Конфигурация клиента для ручных правил.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Лет DS4Windows управлять правилами сокрытия для физических контроллеров и включать HidHide при необходимости. выключите это, чтобы управлять правилами самостоятельно в HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>Настройки поддержки контроллера не удалось сохранить.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER уже работает</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Запустить VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER нуждается в внимании. Проверьте состояние или используйте Установка / Ремонт VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Подключение - недоступно</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Автоматическое скрытие · включено</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Автоматическое скрытие · выключено</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>Скрытие драйвером HidHide · включено</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>Скрытие драйвером HidHide · выключено</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>Скрытие драйвером HidHide · состояние недоступно</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Установите HidHide для открытия клиента конфигурации.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>Клиент конфигурации HidHide не был найден.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Открыть HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>Для передачи микрофона необходим аудиоинтерфейс VIIPER PlayStation.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>Для передачи микрофона необходим аудиоинтерфейс VIIPER PlayStation. Windows все равно может использовать физический микрофон USB непосредственно.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>Контроллеры не обнаружены. Подключите контроллер по USB или Bluetooth и убедитесь, что его тип включён.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>Перезапустите калибровку гироскопа выбранного контроллера. Положите его на устойчивую поверхность и не двигайте около пяти секунд после нажатия.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Подключите и выберите контроллер перед калибровкой гироскопа.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Началась калибровка гироскопа контроллера {0}. Не двигайте контроллер.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Калибровка гироскопа контроллера {0} завершена.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>Калибровка гироскопа прервана, так как контроллер {0} отключён.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>Калибровка гироскопа контроллера {0} не завершилась. Не двигайте контроллер и повторите попытку.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>Название USB-устройства</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Чтобы использовать этот цвет, нажмите «Применить».</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Виртуальные контроллеры Moonlight/Sunshine</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Включает поддержку оригинального контроллера Nintendo Switch Pro. Контроллер Switch 2 Pro обнаруживается отдельно.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Автоматически включать поддержку контроллеров</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Включает поддержку распознанных физических контроллеров при подключении. Типы, отключённые вручную, остаются отключёнными.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>Обнаружен контроллер {0}. Чтобы использовать его в DS4Windows, включите поддержку в разделе «Параметры устройства».</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Включить поддержку</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Закрыть</value>
   </data>
 </root>

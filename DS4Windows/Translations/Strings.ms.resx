@@ -624,13 +624,13 @@ Dilumpuhkan:
     <value>Dayakan Perkhidmatan Pemantauan</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>Sokongan Alat Kawalan DS4</value>
+    <value>Sokongan Alat Kawalan DualShock 4</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>Sokongan Alat Kawalan DualSense</value>
+    <value>Sokongan Alat Kawalan DualSense / Edge</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>Sokongan Alat Kawalan JoyCon</value>
+    <value>Sokongan Alat Kawalan Joy-Con</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Sokongan Alat Kawalan SwitchPro</value>
@@ -684,7 +684,7 @@ Dilumpuhkan:
     <value>Bangun Dari Penggantungan</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>Sokongan Alat Kawalan DS3</value>
+    <value>Sokongan Alat Kawalan DualShock 3</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>Disebabkan oleh pemeta lain yang mendayakan sokongan untuk berbilang jenis peranti secara lalai (Input Steam), DS4Windows hanya mendayakan sokongan untuk membaca daripada alat kawalan DS4 secara lalai. Anda boleh menentukan sokongan pemeta untuk jenis peranti lain yang disokong di sini. Berhati-hati apabila menggunakan DS4Windows dengan pemeta lain yang mungkin berjalan pada masa yang sama.</value>
@@ -6995,5 +6995,60 @@ Sokongan : </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Edit dalam senarai</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Majukan mikrofon pengawal ke Windows</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>Titik akhir mikrofon DS4Windows dibuka dalam Windows.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>Untuk penggunaan USB langsung, pilih mikrofon fizikal DualSense di bawah Masukkan dalam tetapan bunyi Windows.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows menggunakan empat saluran untuk audio USB DualSense. saluran depan membawa bunyi dan saluran belakang membawa haptik asli.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows boleh secara automatik menyembunyikan kawalan fizikal untuk mengelakkan input ganda. HidHide penghalang pemandu memohon peraturan yang dikonfigurasikan di seluruh Windows. Gunakan klien konfigurasi HidHide untuk peraturan manual.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Letak DS4Windows menguruskan peraturan tersembunyi untuk kawalan fizikal dan menyalakan HidHide memadamkan pemandu apabila perlu. Matikan ini untuk menguruskan peraturan anda sendiri dalam HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>Tetapan sokongan kawalan tidak boleh disimpan.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER sudah berjalan.</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Mulakan VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER memerlukan perhatian. semak status atau gunakan Install / Repair VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Sambungan tidak tersedia</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Penyembunyian automatik · aktif</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Penyembunyian automatik · tidak aktif</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>Penyembunyian oleh pemacu HidHide · aktif</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>Penyembunyian oleh pemacu HidHide · tidak aktif</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>Penyembunyian oleh pemacu HidHide · tidak tersedia</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Instal HidHide untuk membuka klien konfigurasi.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>Pelanggan konfigurasi HidHide tidak boleh didapati.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Terbuka HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>Penghantaran mikrofon memerlukan antara muka audio VIIPER PlayStation.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>Penghantaran mikrofon memerlukan antara muka audio VIIPER PlayStation. Windows masih boleh menggunakan mikrofon USB fizikal secara langsung.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>Tiada pengawal dikesan. Sambungkan pengawal melalui USB atau Bluetooth dan pastikan jenisnya didayakan.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>Mulakan semula penentukuran giroskop alat kawalan yang dipilih. Letakkannya pada permukaan yang stabil dan biarkan selama kira-kira lima saat tanpa bergerak selepas mengklik.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Sambung dan pilih alat kawalan sebelum menentukur giroskopnya.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Penentukuran giroskop untuk {0} telah bermula. Jangan gerakkan alat kawalan.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Penentukuran giroskop untuk {0} telah selesai.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>Penentukuran giroskop dihentikan kerana {0} terputus sambungan.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>Penentukuran giroskop untuk {0} tidak selesai. Biarkan alat kawalan pegun dan cuba lagi.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>Nama produk USB</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Pilih Guna untuk menggunakan warna ini.</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Menerima pengawal maya Moonlight / Sunshine</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Mendayakan sokongan untuk pengawal Nintendo Switch Pro asal. Switch 2 Pro dikesan secara berasingan.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Dayakan sokongan pengawal secara automatik</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Mendayakan sokongan apabila pengawal fizikal yang dikenali disambungkan. Jenis yang dinyahdayakan secara manual kekal dinyahdayakan.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>{0} dikesan. Dayakan sokongan dalam “Pilihan Peranti” untuk menggunakannya dengan DS4Windows.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Dayakan sokongan</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Tutup</value>
   </data>
 </root>

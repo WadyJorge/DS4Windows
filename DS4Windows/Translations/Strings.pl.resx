@@ -613,13 +613,13 @@ Przykład: 1_DS4Windows</value>
     <value>Umożliwiamy serwis monitoringu</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>Obsługa kontrolera DS4</value>
+    <value>Obsługa kontrolera DualShock 4</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>Obsługa kontrolerów DualSense</value>
+    <value>Obsługa kontrolerów DualSense / Edge</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>Obsługa kontrolera JoyCon</value>
+    <value>Obsługa kontrolera Joy-Con</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Wsparcie dla Switch Pro Controller</value>
@@ -673,7 +673,7 @@ Przykład: 1_DS4Windows</value>
     <value>Budzenie się z zawieszenia</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>Obsługa kontrolera DS3</value>
+    <value>Obsługa kontrolera DualShock 3</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>Ze względu na inne mapery, które domyślnie umożliwiają obsługę wielu typów urządzeń (Steam Input), DS4Windows domyślnie umożliwia tylko obsługę odczytu z kontrolerów DS4. Można tutaj określić obsługę maperów dla innych obsługiwanych typów urządzeń.</value>
@@ -6972,5 +6972,60 @@ i backup: </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Edytuj na liście</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Przekazuj dźwięk z mikrofonu kontrolera do Windows</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>Punkt końcowy mikrofonu DS4Windows jest otwarty w systemie Windows.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>Aby korzystać bezpośrednio z USB, wybierz fizyczny mikrofon DualSense w obszarze Wejście w ustawieniach dźwięku Windows.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows używa czterech kanałów dźwięku dla kontrolera DualSense podłączonego przez USB. Przednie kanały odtwarzają dźwięk, a tylne odpowiadają za natywne efekty haptyczne.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows może automatycznie ukrywać fizyczne kontrolery, aby zapobiec podwójnemu wejściu. Sterownik HidHide stosuje skonfigurowane reguły w całym systemie Windows. Ręczne reguły można ustawić w konfiguratorze HidHide.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Pozwala DS4Windows zarządzać regułami ukrywania fizycznych kontrolerów i włączać ukrywanie w sterowniku HidHide w razie potrzeby. Wyłącz tę opcję, aby zarządzać regułami samodzielnie w HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>Nie można było zapisać ustawień obsługi kontrolera.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER jest już w trakcie działania.</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Uruchom VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER wymaga uwagi. Sprawdź stan lub użyj instalacji / naprawy VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Uruchomiony · połączenie niedostępne</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Automatyczne ukrywanie · włączone</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Automatyczne ukrywanie · wyłączone</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>Ukrywanie przez sterownik HidHide · włączone</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>Ukrywanie przez sterownik HidHide · wyłączone</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>Ukrywanie przez sterownik HidHide · stan niedostępny</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Zainstaluj HidHide, aby otworzyć klienta konfiguracji.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>Klient konfiguracji HidHide nie został znaleziony.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Otwórz HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>Przesyłanie mikrofonu wymaga interfejsu audio VIIPER PlayStation.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>Przesyłanie mikrofonu wymaga interfejsu audio VIIPER PlayStation. Windows nadal może bezpośrednio korzystać z fizycznego mikrofonu USB.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>Nie wykryto kontrolerów. Podłącz kontroler przez USB lub Bluetooth i upewnij się, że obsługa jego typu jest włączona.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>Uruchom ponownie kalibrację żyroskopu wybranego kontrolera. Połóż go na stabilnej powierzchni i nie poruszaj nim przez około pięć sekund po kliknięciu.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Podłącz i wybierz kontroler przed kalibracją żyroskopu.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Rozpoczęto kalibrację żyroskopu kontrolera {0}. Nie poruszaj kontrolerem.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Kalibracja żyroskopu kontrolera {0} została zakończona.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>Kalibracja żyroskopu została przerwana, ponieważ kontroler {0} został rozłączony.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>Nie udało się ukończyć kalibracji żyroskopu kontrolera {0}. Nie poruszaj kontrolerem i spróbuj ponownie.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>Nazwa produktu USB</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Aby użyć tego koloru, wybierz „Zastosuj”.</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Akceptuj wirtualne sterowniki Moonlight / Sunshine</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Włącza obsługę oryginalnego kontrolera Nintendo Switch Pro. Kontroler Switch 2 Pro jest wykrywany osobno.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Automatycznie włączaj obsługę kontrolerów</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Włącza obsługę rozpoznanych kontrolerów fizycznych po ich podłączeniu. Typy wyłączone ręcznie pozostają wyłączone.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>Wykryto kontroler {0}. Włącz jego obsługę w sekcji „Opcje urządzeń”, aby używać go z DS4Windows.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Włącz obsługę</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Zamknij</value>
   </data>
 </root>

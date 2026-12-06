@@ -612,13 +612,13 @@
     <value>Permite el servicio de monitoreo</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>Soporte para controladores DS4</value>
+    <value>Soporte para controladores DualShock 4</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>Soporte para controladores DualSense</value>
+    <value>Soporte para controladores DualSense / Edge</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>Soporte para controladores JoyCon</value>
+    <value>Soporte para controladores Joy-Con</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
     <value>Soporte de controlador Switch Pro</value>
@@ -672,7 +672,7 @@
     <value>Despertar de la suspensión</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>Soporte para controladores DS3</value>
+    <value>Soporte para controladores DualShock 3</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>Debido a que otros mappers permiten el soporte de varios tipos de dispositivos por defecto (Steam Input), DS4Windows solo permite el soporte de lectura de los controladores DS4 por defecto. Puede especificar el soporte de mappers para otros tipos de dispositivos compatibles aquí.</value>
@@ -6971,5 +6971,60 @@ El backup: </value>
   </data>
   <data name="EditInControllerMappingList" xml:space="preserve">
     <value>Editar en la lista</value>
+  </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Enviar el micrófono del mando a Windows</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>El punto final del micrófono DS4Windows está abierto en Windows.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>Para el uso directo de USB, seleccione el micrófono físico DualSense en Ingreso en la configuración de sonido Windows.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows utiliza cuatro canales para el audio USB DualSense. Los canales delanteros portan sonido y los canales traseros portan haptica nativa.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows puede ocultar automáticamente los controladores físicos para evitar la doble entrada. HidHide El encubrimiento del controlador aplica reglas configuradas a través de Windows. Use el cliente de configuración HidHide para reglas manuales.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Lets DS4Windows administrar las reglas ocultas para los controladores físicos y activar HidHide conductor cuando sea necesario. Apague esto para administrar las reglas usted mismo en HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>No se pudo guardar la configuración de soporte del controlador.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER ya está en marcha.</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Iniciar VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER necesita atención. Compruebe el estado o utilice Instalar / Reparar VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Conexión no disponible</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Ocultación automática · activada</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Ocultación automática · desactivada</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>Ocultación mediante HidHide · activada</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>Ocultación mediante HidHide · desactivada</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>Ocultación mediante HidHide · no disponible</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Instalar HidHide para abrir su cliente de configuración.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>El cliente de configuración HidHide no se pudo encontrar.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Inicio HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>La transmisión de micrófonos requiere una interfaz de audio VIIPER PlayStation.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>La transmisión de micrófonos requiere una interfaz de audio VIIPER PlayStation. Windows todavía puede usar el micrófono físico USB directamente.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>No se detectó ningún mando. Conecta uno por USB o Bluetooth y comprueba que su tipo esté habilitado.</value></data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve"><value>Reinicia la calibración del giroscopio del mando seleccionado. Déjalo sobre una superficie estable y mantenlo inmóvil unos cinco segundos después de pulsar.</value></data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Conecta y selecciona un mando antes de calibrar su giroscopio.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Se ha iniciado la calibración del giroscopio de {0}. Mantén el mando inmóvil.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Se ha completado la calibración del giroscopio de {0}.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>La calibración del giroscopio se detuvo porque se desconectó {0}.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>No se completó la calibración del giroscopio de {0}. Mantén el mando inmóvil e inténtalo de nuevo.</value></data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>Nombre del producto USB</value>
+  </data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Selecciona «Aplicar» para usar este color.</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Aceptar controladores virtuales Moonlight / Sunshine</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Activa la compatibilidad con el mando Nintendo Switch Pro original. El Switch 2 Pro se detecta por separado.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Activar automáticamente la compatibilidad con mandos</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Activa la compatibilidad con mandos físicos reconocidos al conectarlos. Los tipos que desactives manualmente seguirán desactivados.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>Se ha detectado {0}. Activa su compatibilidad en «Opciones de dispositivos» para usarlo con DS4Windows.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Activar compatibilidad</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Cerrar</value>
   </data>
 </root>

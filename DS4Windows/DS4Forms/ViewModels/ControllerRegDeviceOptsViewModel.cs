@@ -18,6 +18,7 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -30,19 +31,33 @@ using JoinedGyroProvider = DS4Windows.JoyConDeviceOptions.JoinedGyroProvider;
 
 namespace DS4WinWPF.DS4Forms.ViewModels
 {
-    public class ControllerRegDeviceOptsViewModel
+    public class ControllerRegDeviceOptsViewModel : INotifyPropertyChanged
     {
         private ControlServiceDeviceOptions serviceDeviceOpts;
 
-        public bool EnableDS4 { get => serviceDeviceOpts.DS4DeviceOpts.Enabled; }
+        public bool EnableDS4 { get => serviceDeviceOpts.DS4DeviceOpts.Enabled; set => serviceDeviceOpts.SetManualSupport(ControllerSupportFamily.DualShock4, value); }
 
-        public bool EnableDualSense { get => serviceDeviceOpts.DualSenseOpts.Enabled; }
+        public bool EnableDualSense { get => serviceDeviceOpts.DualSenseOpts.Enabled; set => serviceDeviceOpts.SetManualSupport(ControllerSupportFamily.DualSense, value); }
 
-        public bool EnableSwitchPro { get => serviceDeviceOpts.SwitchProDeviceOpts.Enabled; }
+        public bool EnableSwitchPro { get => serviceDeviceOpts.SwitchProDeviceOpts.Enabled; set => serviceDeviceOpts.SetManualSupport(ControllerSupportFamily.SwitchPro, value); }
 
-        public bool EnableJoyCon { get => serviceDeviceOpts.JoyConDeviceOpts.Enabled; }
+        public bool EnableJoyCon { get => serviceDeviceOpts.JoyConDeviceOpts.Enabled; set => serviceDeviceOpts.SetManualSupport(ControllerSupportFamily.JoyCon, value); }
 
-        public bool EnableDS3 { get => serviceDeviceOpts.DS3DeviceOpts.Enabled; }
+        public bool EnableDS3 { get => serviceDeviceOpts.DS3DeviceOpts.Enabled; set => serviceDeviceOpts.SetManualSupport(ControllerSupportFamily.DualShock3, value); }
+        public bool EnableGameCube { get => serviceDeviceOpts.GameCubeDeviceOpts.Enabled; set => serviceDeviceOpts.SetManualSupport(ControllerSupportFamily.GameCube, value); }
+
+        public event PropertyChangedEventHandler PropertyChanged;
+        internal void RefreshSupportSetting(ControllerSupportFamily family) =>
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(family switch
+            {
+                ControllerSupportFamily.DualShock3 => nameof(EnableDS3),
+                ControllerSupportFamily.DualShock4 => nameof(EnableDS4),
+                ControllerSupportFamily.DualSense => nameof(EnableDualSense),
+                ControllerSupportFamily.SwitchPro => nameof(EnableSwitchPro),
+                ControllerSupportFamily.JoyCon => nameof(EnableJoyCon),
+                ControllerSupportFamily.GameCube => nameof(EnableGameCube),
+                _ => null,
+            }));
 
         public DS4DeviceOptions DS4DeviceOpts { get => serviceDeviceOpts.DS4DeviceOpts; }
         public DS3DeviceOptions DS3DeviceOpts { get => serviceDeviceOpts.DS3DeviceOpts; }
@@ -79,10 +94,13 @@ namespace DS4WinWPF.DS4Forms.ViewModels
 
         public bool VerboseLogMessages { get => serviceDeviceOpts.VerboseLogMessages; set => serviceDeviceOpts.VerboseLogMessages = value; }
 
-        private List<DeviceListItem> currentInputDevices = new List<DeviceListItem>();
-        public List<DeviceListItem> CurrentInputDevices { get => currentInputDevices; }
+        private readonly Dictionary<DS4Device, DeviceListItem> seenInputDevices = new(ReferenceEqualityComparer.Instance);
+        private List<DeviceListItem> currentInputDevices = new();
+        public IReadOnlyList<DeviceListItem> CurrentInputDevices => currentInputDevices;
 
-        private List<ControllerOptionsStore> controllerOptionsStores = new List<ControllerOptionsStore>();
+        private ControllerOptionsStore SelectedOptions =>
+            (uint)controllerSelectedIndex < (uint)currentInputDevices.Count
+                ? currentInputDevices[controllerSelectedIndex].Device.optionsStore : null;
 
         private int controllerSelectedIndex = -1;
         public int ControllerSelectedIndex
@@ -99,22 +117,22 @@ namespace DS4WinWPF.DS4Forms.ViewModels
 
         public DS4ControllerOptions CurrentDS4Options
         {
-            get => controllerOptionsStores[controllerSelectedIndex] as DS4ControllerOptions;
+            get => SelectedOptions as DS4ControllerOptions;
         }
 
         public DualSenseControllerOptions CurrentDSOptions
         {
-            get => controllerOptionsStores[controllerSelectedIndex] as DualSenseControllerOptions;
+            get => SelectedOptions as DualSenseControllerOptions;
         }
 
         public SwitchProControllerOptions CurrentSwitchProOptions
         {
-            get => controllerOptionsStores[controllerSelectedIndex] as SwitchProControllerOptions;
+            get => SelectedOptions as SwitchProControllerOptions;
         }
 
         public JoyConControllerOptions CurrentJoyConOptions
         {
-            get => controllerOptionsStores[controllerSelectedIndex] as JoyConControllerOptions;
+            get => SelectedOptions as JoyConControllerOptions;
         }
 
         private int currentTabSelectedIndex = 0;
@@ -135,16 +153,26 @@ namespace DS4WinWPF.DS4Forms.ViewModels
         {
             this.serviceDeviceOpts = serviceDeviceOpts;
 
-            int idx = 0;
-            foreach(DS4Device device in service.DS4Controllers)
+            RefreshInputDevices(service.DS4Controllers);
+        }
+
+        internal bool RefreshInputDevices(IEnumerable<DS4Device> devices)
+        {
+            var detected = new List<DeviceListItem>();
+            foreach (DS4Device device in devices)
             {
-                if (device != null)
-                {
-                    currentInputDevices.Add(new DeviceListItem(device));
-                    controllerOptionsStores.Add(device.optionsStore);
-                }
-                idx++;
+                if (device == null || device.IsRemoving || device.IsRemoved)
+                    continue;
+
+                if (!seenInputDevices.TryGetValue(device, out DeviceListItem item))
+                    seenInputDevices.Add(device, item = new DeviceListItem(device));
+                detected.Add(item);
             }
+            if (currentInputDevices.SequenceEqual(detected))
+                return false;
+
+            currentInputDevices = detected;
+            return true;
         }
 
         private object dataContextObject = null;
@@ -152,11 +180,9 @@ namespace DS4WinWPF.DS4Forms.ViewModels
 
         public int FindTabOptionsIndex()
         {
-            if ((uint)controllerSelectedIndex >= (uint)controllerOptionsStores.Count ||
-                controllerOptionsStores[controllerSelectedIndex] == null)
+            ControllerOptionsStore currentStore = SelectedOptions;
+            if (currentStore == null)
                 return 0; // Transport-owned devices have profile-level options.
-            ControllerOptionsStore currentStore =
-                controllerOptionsStores[controllerSelectedIndex];
 
             int result = 0;
             switch (currentStore.DeviceType)
@@ -189,11 +215,9 @@ namespace DS4WinWPF.DS4Forms.ViewModels
         public void FindFittingDataContext()
         {
             dataContextObject = null;
-            if ((uint)controllerSelectedIndex >= (uint)controllerOptionsStores.Count ||
-                controllerOptionsStores[controllerSelectedIndex] == null)
+            ControllerOptionsStore currentStore = SelectedOptions;
+            if (currentStore == null)
                 return;
-            ControllerOptionsStore currentStore =
-                controllerOptionsStores[controllerSelectedIndex];
 
             switch (currentStore.DeviceType)
             {
@@ -223,7 +247,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
 
         internal void SaveControllerConfigs(Action<DS4Device> save)
         {
-            foreach (DeviceListItem item in currentInputDevices)
+            foreach (DeviceListItem item in seenInputDevices.Values)
             {
                 if (item.Device.optionsStore != null)
                     save(item.Device);

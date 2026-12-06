@@ -636,19 +636,40 @@ Disabled:
     <value>Enable Monitoring Service</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>DS4 Controller Support</value>
+    <value>DualShock 4 Support</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>DualSense Controller Support</value>
+    <value>DualSense / Edge Support</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>JoyCon Controller Support</value>
+    <value>Joy-Con Support</value>
   </data>
   <data name="ControllerSupportGameCube" xml:space="preserve">
-    <value>GameCube Controller Support</value>
+    <value>GameCube Support</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
-    <value>Switch Pro Controller Support</value>
+    <value>Switch Pro Support</value>
+  </data>
+  <data name="ControllerSupportMoonlightSunshine" xml:space="preserve">
+    <value>Moonlight / Sunshine Virtual Controller Support</value>
+  </data>
+  <data name="ControllerSupportSwitchProTip" xml:space="preserve">
+    <value>Enables support for the original Nintendo Switch Pro Controller. Switch 2 Pro uses separate discovery.</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupport" xml:space="preserve">
+    <value>Automatically enable controller support</value>
+  </data>
+  <data name="AutomaticallyEnableControllerSupportTip" xml:space="preserve">
+    <value>Enable support for recognized physical controllers when they connect. Controller types you manually disable stay disabled.</value>
+  </data>
+  <data name="UI_F541E9DD0FDFFBCD" xml:space="preserve">
+    <value>{0} detected. Enable support in Device Options to use it with DS4Windows.</value>
+  </data>
+  <data name="UI_3399EDC7128B0442" xml:space="preserve">
+    <value>Enable support</value>
+  </data>
+  <data name="UI_48845BFF334A50A5" xml:space="preserve">
+    <value>Dismiss</value>
   </data>
   <data name="Copycat" xml:space="preserve">
     <value>Copycat</value>
@@ -699,7 +720,7 @@ Disabled:
     <value>Waking Up From Suspend</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
-    <value>DS3 Controller Support</value>
+    <value>DualShock 3 Support</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
     <value>Due to other mappers enabling support for multiple device types by default (Steam Input), DS4Windows only enables support for reading from DS4 controllers by default. You can specify mapper support for other supported device types here. Be careful when using DS4Windows with other possible mappers running at the same time.</value>
@@ -8090,6 +8111,9 @@ X axis: {0}, Y axis: {1}</value>
   <data name="UI_7BC04149A530604E" xml:space="preserve">
     <value>USB device revision</value>
   </data>
+  <data name="UI_F13856501C290833" xml:space="preserve">
+    <value>USB product name</value>
+  </data>
   <data name="UI_A24FFD8E9805081E" xml:space="preserve">
     <value>Update version</value>
   </data>
@@ -8589,6 +8613,10 @@ X axis: {0}, Y axis: {1}</value>
   <data name="OverviewShowFactTitles" xml:space="preserve">
     <value>Show icon titles</value>
   </data>
+  <data name="OverviewForwardControllerMicrophone" xml:space="preserve"><value>Forward controller microphone to Windows</value></data>
+  <data name="OverviewVirtualMicrophoneOpen" xml:space="preserve"><value>The DS4Windows microphone endpoint is open in Windows.</value></data>
+  <data name="OverviewDirectUsbMicrophoneHelp" xml:space="preserve"><value>For direct USB use, choose the physical DualSense microphone under Input in Windows Sound settings.</value></data>
+  <data name="OverviewDirectUsbSpeakerHelp" xml:space="preserve"><value>Windows uses four channels for USB DualSense audio. The front channels carry sound and the rear channels carry native haptics.</value></data>
   <data name="OverviewShowQuickActions" xml:space="preserve">
     <value>Show Overview footer</value>
   </data>
@@ -8615,6 +8643,14 @@ X axis: {0}, Y axis: {1}</value>
   <data name="OverviewEditProfileHelp" xml:space="preserve">
     <value>Open the active controller profile in the full Profile Editor.</value>
   </data>
+  <data name="OverviewGyroCalibrationHelp" xml:space="preserve">
+    <value>Restart gyro calibration for the selected controller. Set it on a stable surface and keep it still for about five seconds after clicking.</value>
+  </data>
+  <data name="UI_E0C80C5C572E2C0B" xml:space="preserve"><value>Connect and select a controller before calibrating its gyro.</value></data>
+  <data name="UI_E52BAC1029BE74DF" xml:space="preserve"><value>Gyro calibration started for {0}. Keep the controller still.</value></data>
+  <data name="UI_F6559A96D2C3300E" xml:space="preserve"><value>Gyro calibration completed for {0}.</value></data>
+  <data name="UI_3C891BA40E200D69" xml:space="preserve"><value>Gyro calibration stopped because {0} disconnected.</value></data>
+  <data name="UI_C9FE9E3DB1BA7983" xml:space="preserve"><value>Gyro calibration did not complete for {0}. Keep the controller still and try again.</value></data>
   <data name="DS3PressureButtonsTitle" xml:space="preserve">
     <value>Pressure-sensitive buttons</value>
   </data>
@@ -8684,4 +8720,25 @@ X axis: {0}, Y axis: {1}</value>
   <data name="UI_28921D73B39580D4" xml:space="preserve"><value>Initialising {0}…</value></data>
   <data name="UI_4CB49E4CD89811DC" xml:space="preserve"><value>DS4Windows is stopped</value></data>
   <data name="UI_3C152BCB8ECD152E" xml:space="preserve"><value>Select {0} in the bottom-right corner to use your controllers through DS4Windows.</value></data>
+  <data name="UI_C0F1C26AF1C88310" xml:space="preserve"><value>DS4Windows can automatically hide physical controllers to prevent double input. HidHide driver cloaking applies configured rules across Windows. Use the HidHide configuration client for manual rules.</value></data>
+  <data name="UI_DBEBD1D64C0141B1" xml:space="preserve"><value>Lets DS4Windows manage hiding rules for physical controllers and turn on HidHide driver cloaking when needed. Turn this off to manage rules yourself in HidHide.</value></data>
+  <data name="UI_9197003D438BFECF" xml:space="preserve"><value>Controller support settings could not be saved.</value></data>
+  <data name="UI_972B59ED0CDFBDD1" xml:space="preserve"><value>VIIPER is already running.</value></data>
+  <data name="UI_69A479217A788A9D" xml:space="preserve"><value>Start VIIPER</value></data>
+  <data name="UI_6C6A143D3FF436E2" xml:space="preserve"><value>VIIPER needs attention. Check the status or use Install / Repair VIIPER.</value></data>
+  <data name="UI_C0C5DE8AE11081B6" xml:space="preserve"><value>Running · connection unavailable</value></data>
+  <data name="UI_DE1BAB324437B0D0" xml:space="preserve"><value>Automatic hiding on</value></data>
+  <data name="UI_E3A3B43EC11479C5" xml:space="preserve"><value>Automatic hiding off</value></data>
+  <data name="UI_B5268D752C16002D" xml:space="preserve"><value>HidHide driver cloaking on</value></data>
+  <data name="UI_860CB04185DF6547" xml:space="preserve"><value>HidHide driver cloaking off</value></data>
+  <data name="UI_419E9E011D578E4C" xml:space="preserve"><value>HidHide driver cloaking status unavailable</value></data>
+  <data name="UI_8EB674B6A1CFD136" xml:space="preserve"><value>Install HidHide to open its configuration client.</value></data>
+  <data name="UI_36FE42DAE52FCF14" xml:space="preserve"><value>The HidHide configuration client could not be found.</value></data>
+  <data name="UI_9A09B4B0930F5595" xml:space="preserve"><value>Open HidHide</value></data>
+  <data name="UI_DBD760A7D8AF4F61" xml:space="preserve"><value>Microphone forwarding needs a VIIPER PlayStation audio interface.</value></data>
+  <data name="UI_F40D71F247392921" xml:space="preserve"><value>Microphone forwarding needs a VIIPER PlayStation audio interface. Windows can still use the physical USB microphone directly.</value></data>
+  <data name="UI_8BB20A946A4FCB61" xml:space="preserve"><value>No controllers detected. Connect a controller via USB or Bluetooth and make sure its type is enabled.</value></data>
+  <data name="UI_BFB138B519F64336" xml:space="preserve">
+    <value>Select Apply to use this colour.</value>
+  </data>
 </root>

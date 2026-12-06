@@ -167,6 +167,9 @@ namespace DS4WinWPF.DS4Forms.ViewModels
 
         internal bool ShowLegacyMicrophoneRouting => DeviceType == null;
 
+        internal bool ShowsDirectUsbAudioHelp => IsDualSense && IsGenuineSonyController &&
+            ConnectionType == DS4Windows.ConnectionType.USB;
+
         internal ControllerMicrophoneUiState GetMicrophoneUiState(
             OutContType outputType, bool activeStreamSupportsMicrophone,
             bool requireActiveStream)
@@ -205,7 +208,9 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                 return new ControllerMicrophoneUiState(
                     ControllerMicrophoneUiStatus.RequiresPlayStationOutput,
                     canEnable: false,
-                    global::DS4Windows.UiText.Get("A VIIPER PlayStation audio interface is required to expose the controller microphone."));
+                    global::DS4Windows.UiText.Get(ConnectionType == DS4Windows.ConnectionType.USB
+                        ? "Microphone forwarding needs a VIIPER PlayStation audio interface. Windows can still use the physical USB microphone directly."
+                        : "Microphone forwarding needs a VIIPER PlayStation audio interface."));
             }
 
             if (requireActiveStream && !activeStreamSupportsMicrophone &&
@@ -376,7 +381,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                 InputDeviceType.DS4 => new ControllerUiCapabilities(
                     deviceType,
                     "DualShock 4",
-                    "DualShock 4 Controller.png",
+                    "Controllers/DualShock4/Front.png",
                     isPlayStationController: true,
                     showControllerAudioSettings: true,
                     showDualSenseHardwareControls: false,
@@ -391,8 +396,8 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                     deviceType,
                     productId == 0x0DF2 ? "DualSense Edge" : "DualSense",
                     productId == 0x0DF2
-                        ? "DualSense Edge Controller.png"
-                        : "DualSense Controller.png",
+                        ? "Controllers/DualSenseEdge/Front.png"
+                        : "Controllers/DualSense/Front.png",
                     isPlayStationController: true,
                     showControllerAudioSettings: true,
                     showDualSenseHardwareControls: true,
@@ -406,7 +411,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                 InputDeviceType.SwitchPro => new ControllerUiCapabilities(
                     deviceType,
                     productId == 0x2069 ? "Switch 2 Pro" : "Switch Pro",
-                    "Switch 2 Pro Controller.png",
+                    "Controllers/Switch2Pro/Front.png",
                     isPlayStationController: false,
                     showControllerAudioSettings: false,
                     showDualSenseHardwareControls: false,
@@ -437,7 +442,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                             "Joy-Con 2 (L)" :
                         deviceType == InputDeviceType.Switch2JoyConRight ?
                             "Joy-Con 2 (R)" : "Joy-Con 2 (Joined)",
-                        "Switch 2 Pro Controller.png",
+                        "Controllers/Switch2Pro/Front.png",
                         isPlayStationController: false,
                         showControllerAudioSettings: false,
                         showDualSenseHardwareControls: false,
@@ -456,7 +461,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                     deviceType == InputDeviceType.JoyConL ? "Joy-Con (L)" :
                         deviceType == InputDeviceType.JoyConR ? "Joy-Con (R)" :
                         "Joy-Con Grip",
-                    "Switch 2 Pro Controller.png",
+                    "Controllers/Switch2Pro/Front.png",
                     isPlayStationController: false,
                     showControllerAudioSettings: false,
                     showDualSenseHardwareControls: false,
@@ -468,7 +473,7 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                 InputDeviceType.DS3 => new ControllerUiCapabilities(
                     deviceType,
                     "DualShock 3",
-                    "DualShock 4 Controller.png",
+                    "Controllers/DualShock3/Front.png",
                     isPlayStationController: true,
                     showControllerAudioSettings: false,
                     showDualSenseHardwareControls: false,

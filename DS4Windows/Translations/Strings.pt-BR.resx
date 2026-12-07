@@ -65,13 +65,13 @@
     <value>Ação</value>
   </data>
   <data name="AddDirectory" xml:space="preserve">
-    <value>Adicionar Diretório</value>
+    <value>Adicionar Pasta</value>
   </data>
   <data name="AddPrograms" xml:space="preserve">
     <value>Adicionar Programas</value>
   </data>
   <data name="AddStartMenuPrograms" xml:space="preserve">
-    <value>Adicionar Programas do Menu de Inicialização</value>
+    <value>Adicionar Programas do Menu Iniciar</value>
   </data>
   <data name="AddSteamGames" xml:space="preserve">
     <value>Adicionar Jogos da Steam</value>
@@ -80,7 +80,7 @@
     <value>Todos</value>
   </data>
   <data name="AutoProfiles" xml:space="preserve">
-    <value>Perfis automáticos</value>
+    <value>Perfis Automáticos</value>
   </data>
   <data name="Battery" xml:space="preserve">
     <value>Bateria</value>
@@ -89,22 +89,22 @@
     <value>Procurar</value>
   </data>
   <data name="BrowseOtherPrograms" xml:space="preserve">
-    <value>Procurar por Outros Programas</value>
+    <value>Procurar outros Programas</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="CheckUpdateNow" xml:space="preserve">
-    <value>Verificar Atualizações Agora</value>
+    <value>Verificar atualizações agora</value>
   </data>
   <data name="CheckUpdateStartup" xml:space="preserve">
-    <value>Verificar Atualizações para DS4Windows na inicialização</value>
+    <value>Verificar atualizações ao iniciar o DS4Windows</value>
   </data>
   <data name="Clear" xml:space="preserve">
     <value>Limpar</value>
   </data>
   <data name="CloseMinimizes" xml:space="preserve">
-    <value>Fechar Minimiza</value>
+    <value>Minimizar ao fechar</value>
   </data>
   <data name="Color" xml:space="preserve">
     <value>Cor</value>
@@ -128,10 +128,10 @@
     <value>Painel de Controle</value>
   </data>
   <data name="Delete" xml:space="preserve">
-    <value>Deletar</value>
+    <value>Excluir</value>
   </data>
   <data name="DriverSetup" xml:space="preserve">
-    <value>Configuração Controle/Driver</value>
+    <value>Configuração de Controle/Driver</value>
   </data>
   <data name="Duplicate" xml:space="preserve">
     <value>Duplicar</value>
@@ -146,19 +146,19 @@
     <value>Exportar</value>
   </data>
   <data name="Full" xml:space="preserve">
-    <value>Cheio</value>
+    <value>Completo</value>
   </data>
   <data name="Gyro" xml:space="preserve">
     <value>Giroscópio</value>
   </data>
   <data name="HideUnchecked" xml:space="preserve">
-    <value>Ocultar Desmarcados</value>
+    <value>Ocultar Itens Desmarcados</value>
   </data>
   <data name="Import" xml:space="preserve">
     <value>Importar</value>
   </data>
   <data name="LeftStick" xml:space="preserve">
-    <value>Controle Esquerdo</value>
+    <value>Analógico Esquerdo</value>
   </data>
   <data name="Log" xml:space="preserve">
     <value>Registro</value>
@@ -185,7 +185,7 @@
     <value>Perfil</value>
   </data>
   <data name="ProfileFolder" xml:space="preserve">
-    <value>Pasta de Perfil</value>
+    <value>Pasta do Perfil</value>
   </data>
   <data name="QuickCharge" xml:space="preserve">
     <value>Carregamento Rápido</value>
@@ -200,7 +200,7 @@
     <value>Remover Ação</value>
   </data>
   <data name="RightStick" xml:space="preserve">
-    <value>Controle Direito</value>
+    <value>Analógico Direito</value>
   </data>
   <data name="Rumble" xml:space="preserve">
     <value>Vibração</value>
@@ -224,22 +224,22 @@
     <value>Iniciar Minimizado</value>
   </data>
   <data name="StartText" xml:space="preserve">
-    <value>Começar</value>
+    <value>Iniciar</value>
   </data>
   <data name="Status" xml:space="preserve">
-    <value>Estatuto</value>
+    <value>Status</value>
   </data>
   <data name="StopText" xml:space="preserve">
     <value>Parar</value>
   </data>
   <data name="TouchScroll" xml:space="preserve">
-    <value>Rolagem</value>
+    <value>Rolar</value>
   </data>
   <data name="TouchSlide" xml:space="preserve">
     <value>Deslizar</value>
   </data>
   <data name="TouchTap" xml:space="preserve">
-    <value>Pressionar</value>
+    <value>Toque</value>
   </data>
   <data name="Trigger" xml:space="preserve">
     <value>Gatilho</value>
@@ -251,45 +251,45 @@
     <value>seg</value>
   </data>
   <data name="RumbleMaxSecsTip" xml:space="preserve">
-    <value>Parar vibração automaticamente em segundos (0=auto parar desabilitado)</value>
+    <value>Parar a vibração automaticamente após este número de segundos (0 = desativado)</value>
   </data>
   <data name="WindowTitle" xml:space="preserve">
-    <value>Titulo da janela</value>
+    <value>Título da janela</value>
   </data>
   <data name="MoveUp" xml:space="preserve">
-    <value>Mover acima</value>
+    <value>Mover para Cima</value>
   </data>
   <data name="MoveDown" xml:space="preserve">
-    <value>Mover abaixo</value>
+    <value>Mover para Baixo</value>
   </data>
   <data name="AutoProfPathTip" xml:space="preserve">
-    <value>↑ABC = Match at the beginning of string (^) Ebay ABC$ = Match at the end of string ($) Ebay *ABC =Contém uma string (*)</value>
+    <value>Caminho do processo. ^ABC = Corresponde ao início do texto (^) | ABC$ = Corresponde ao final do texto ($) | *ABC = Contém uma parte do texto (*)</value>
   </data>
   <data name="AutoProfTitleTip" xml:space="preserve">
-    <value>Título da janela. ^ABC = Match at the beginning of string (^) Ebay ABC$ = Match at the end of string ($) Ebay *ABC = Contains a string (*)</value>
+    <value>Título da janela. ^ABC = Corresponde ao início do texto (^) | ABC$ = Corresponde ao final do texto ($) | *ABC = Contém uma parte do texto (*)</value>
   </data>
   <data name="GamepadTest" xml:space="preserve">
-    <value>Testar controle</value>
+    <value>Teste do Controle</value>
   </data>
   <data name="EnableOutputDataToDS4" xml:space="preserve">
-    <value>Habilitar saida de dados para o DS4</value>
+    <value>Ativar Envio de Dados ao DS4</value>
   </data>
   <data name="EnableOutputDataToDS4Tip" xml:space="preserve">
-    <value>Enviar dados da lightbar e de vibração periodicamente para o DS4. Desmarcar se o controle não suportar a recepção de dados.
-        Mudanças nessa opção são ativadas ao conectar ao controle.</value>
+    <value>Envia periodicamente ao controle DS4 os dados da barra de luz e da vibração. Desmarque esta opção se o controle não aceitar esses dados.
+        As alterações nesta opção entram em vigor quando o controle é conectado.</value>
     <comment>To enter a line break into a string resource value in VisualStudio resource editor press Shift+Enter.</comment>
   </data>
   <data name="Apply" xml:space="preserve">
     <value>Aplicar</value>
   </data>
   <data name="HidNinja" xml:space="preserve">
-    <value>Hidrinha</value>
+    <value>HidNinja</value>
   </data>
   <data name="CustomExeName" xml:space="preserve">
-    <value>Nome Exe customizado.</value>
+    <value>Nome Personalizado do Executável</value>
   </data>
   <data name="CustomExeNameInfo" xml:space="preserve">
-    <value>Alguns jogos implementam um bloco que faz com que a entrada DS4 seja ignorada se um jogo detectar DS4Windows.exe ou InputMapper.exe rodando no momento. Uma alternativa para o bloco é renomear DS4Windows.exe para que a verificação no jogo falhe. Especificar um nome de exe personalizado aqui permite que DS4Updater atualize automaticamente uma cópia personalizada de DS4Windows para o nome de arquivo desejado. Certifique-se de omitir a extensão.
+    <value>Alguns jogos bloqueiam a entrada do DS4 quando detectam DS4Windows.exe ou InputMapper.exe em execução. Uma forma de contornar esse bloqueio é renomear DS4Windows.exe para que o jogo não o detecte. Ao informar aqui um nome personalizado para o executável, o DS4Updater atualizará automaticamente uma cópia personalizada do DS4Windows com o nome de arquivo desejado. Não inclua a extensão.
 
     Exemplo: whyme_DS4Windows</value>
   </data>
@@ -297,49 +297,49 @@
     <value>XInputChecker</value>
   </data>
   <data name="Controller5Text" xml:space="preserve">
-    <value>Controlador 5</value>
+    <value>Controle 5</value>
   </data>
   <data name="Controller6Text" xml:space="preserve">
-    <value>Controlador 6</value>
+    <value>Controle 6</value>
   </data>
   <data name="Controller7Text" xml:space="preserve">
-    <value>Controlador 7</value>
+    <value>Controle 7</value>
   </data>
   <data name="Controller8Text" xml:space="preserve">
-    <value>Controlador 8</value>
+    <value>Controle 8</value>
   </data>
   <data name="GamepadGyroCameraDescription" xml:space="preserve">
-    <value>Mapeia a saída do controlador para um gamepad padrão XInput ou DS4. O Gyro é mapeado para um Joystick parecido com um mouse.</value>
+    <value>Mapeia a saída do controle para um gamepad padrão XInput ou DS4. O giroscópio é mapeado para um analógico que funciona como mouse.</value>
   </data>
   <data name="GamepadGyroCameraName" xml:space="preserve">
-    <value>Gamepad com Joystick parecido com o mouse</value>
+    <value>Gamepad com Analógico como Mouse</value>
   </data>
   <data name="GamepadPresetDescription" xml:space="preserve">
-    <value>Mapeia a saída do controlador para um padrão gamepad</value>
+    <value>Mapeia a saída do controle para um gamepad padrão.</value>
   </data>
   <data name="GamepadPresetName" xml:space="preserve">
     <value>Gamepad</value>
   </data>
   <data name="KBMGyroMouseDescription" xml:space="preserve">
-    <value>Mapeia a saída do controlador para controles Teclado+Mouse virtuais. Útil para jogar jogos FPS sem suporte de gamepad. O Gyro é mapeado para um mouse virtual.</value>
+    <value>Mapeia a saída do controle para controles virtuais de teclado e mouse. Útil para jogar FPS sem suporte a gamepad. O giroscópio é mapeado para um mouse virtual.</value>
   </data>
   <data name="KBMGyroMouseName" xml:space="preserve">
-    <value>Controles Teclado+Mouse com mouse Gyro</value>
+    <value>Controles de Teclado e Mouse com Giroscópio</value>
   </data>
   <data name="KBMPresetDescription" xml:space="preserve">
-    <value>Mapeia a saída do controlador para controles KB+M virtuais. Útil para jogar jogos FPS sem suporte de gamepad.</value>
+    <value>Mapeia a saída do controle para controles virtuais de teclado e mouse. Útil para jogar FPS sem suporte a gamepad.</value>
   </data>
   <data name="KBMPresetName" xml:space="preserve">
-    <value>Controles Teclado e Mouse</value>
+    <value>Controles de Teclado e Mouse</value>
   </data>
   <data name="MixedGyroMousePresetDescription" xml:space="preserve">
-    <value>Mapeia os botões e os eixos para um padrão de jogo. Mapeia o Giro para um mouse virtual</value>
+    <value>Mapeia os botões e os eixos para um gamepad padrão. Mapeia o giroscópio para um mouse virtual.</value>
   </data>
   <data name="MixedGyroMousePresetName" xml:space="preserve">
-    <value>Gamepad com mouse Gyro</value>
+    <value>Gamepad com Mouse pelo Giroscópio</value>
   </data>
   <data name="MixedPresetDescription" xml:space="preserve">
-    <value>Mapeia a saída do controlador para o gamepad misto XInput + mouse RS.</value>
+    <value>Mapeia a saída do controle para uma combinação de gamepad XInput e mouse no analógico direito (RS).</value>
   </data>
   <data name="MixedPresetName" xml:space="preserve">
     <value>Gamepad com Câmera de Alta Precisão</value>
@@ -348,13 +348,13 @@
     <value>Descrição</value>
   </data>
   <data name="PresetIntroText" xml:space="preserve">
-    <value>Você quer usar uma opção pré-definida? A escolha de Não fará com que o Editor de Perfil utilize um perfil Gamepad vazio.</value>
+    <value>Deseja usar uma predefinição? Se escolher Não, o Editor de Perfil usará um perfil Gamepad vazio.</value>
   </data>
   <data name="Presets" xml:space="preserve">
     <value>Predefinições</value>
   </data>
   <data name="Changelog" xml:space="preserve">
-    <value>Log de mudanças</value>
+    <value>Registro de Alterações</value>
   </data>
   <data name="Close" xml:space="preserve">
     <value>Fechar</value>
@@ -363,7 +363,7 @@
     <value>Perfis</value>
   </data>
   <data name="NoControllersConnected" xml:space="preserve">
-    <value>Nenhum Controle Conectado (Máx {0})</value>
+    <value>Nenhum Controle Conectado (Máx. {0})</value>
   </data>
   <data name="FlickThreshold" xml:space="preserve">
     <value>Limiar de Flick</value>
@@ -375,22 +375,22 @@
     <value>Limiar do Ângulo Mínimo</value>
   </data>
   <data name="RealWorldCalibration" xml:space="preserve">
-    <value>Calibração Real</value>
+    <value>Calibração no Mundo Real</value>
   </data>
   <data name="AddWindowTitleRule" xml:space="preserve">
-    <value>Adicionar regra de título da janela</value>
+    <value>Adicionar Regra de Título da Janela</value>
   </data>
   <data name="WindowTitleRule" xml:space="preserve">
-    <value>Regra de título da janela</value>
+    <value>Regra de Título da Janela</value>
   </data>
   <data name="SendGameFeedbackToPhysicalController" xml:space="preserve">
-    <value>Enviar o feedback do jogo ao controle físico</value>
+    <value>Enviar Feedback do Jogo ao Controle Físico</value>
   </data>
   <data name="SendGameFeedbackToPhysicalControllerTip" xml:space="preserve">
-    <value>Recomendado. Envia vibração, efeitos hápticos do DualSense convertidos, efeitos compatíveis dos gatilhos adaptáveis e iluminação enviados pelos jogos ao controle físico conectado. Desative esta opção apenas se um controle não puder receber a saída; ao desativá-la, esses efeitos de feedback dos jogos deixam de ser enviados. Reconecte o controle após alterar esta configuração.</value>
+    <value>Recomendado. Envia ao controle físico conectado a vibração, os efeitos hápticos convertidos do DualSense, os efeitos compatíveis dos gatilhos adaptáveis e a iluminação dos jogos. Desative esta opção apenas se o controle não puder receber esses dados; ao desativá-la, esses efeitos do jogo deixam de ser enviados. Reconecte o controle após alterar esta configuração.</value>
   </data>
   <data name="ViGEmPluginFailure" xml:space="preserve">
-    <value>O controle virtual não pôde iniciar (erro {0}). Acesse Configurações &gt; Componentes e selecione Instalar / Reparar VIIPER. Consulte o log para mais detalhes.</value>
+    <value>O controle virtual não pôde ser iniciado (erro {0}). Acesse Configurações &gt; Componentes e selecione Instalar / Reparar VIIPER. Consulte o log para mais detalhes.</value>
   </data>
   <data name="CRC32Fail" xml:space="preserve">
     <value>A verificação de integridade dos dados do dispositivo sem fio falhou. O dispositivo será fechado.</value>
@@ -405,100 +405,100 @@
     <value>HidHide</value>
   </data>
   <data name="HidHideConfigClient" xml:space="preserve">
-    <value>Cliente de configuração HidHide</value>
+    <value>Cliente de Configuração do HidHide</value>
   </data>
   <data name="ExclusiveAccess" xml:space="preserve">
-    <value>Acesso exclusivo</value>
+    <value>Acesso Exclusivo</value>
   </data>
   <data name="HidGuardianAccess" xml:space="preserve">
-    <value>Acesso HidGuardiano</value>
+    <value>Acesso ao HidGuardian</value>
   </data>
   <data name="HidHideAccess" xml:space="preserve">
-    <value>HidHide Acesso</value>
+    <value>Acesso ao HidHide</value>
   </data>
   <data name="SharedAccess" xml:space="preserve">
-    <value>Acesso compartilhado</value>
+    <value>Acesso Compartilhado</value>
   </data>
   <data name="RenameProfile" xml:space="preserve">
-    <value>Renato</value>
+    <value>Renomear</value>
   </data>
   <data name="DisableVirtualController" xml:space="preserve">
-    <value>Desativar controladores virtuais</value>
+    <value>Desativar Controle Virtual</value>
   </data>
   <data name="DisableVirtualControllerTip" xml:space="preserve">
-    <value>Não gerar/associar controladores virtuais para controladores conectados usando este perfil (Aplicável em salvar perfil)</value>
+    <value>Não cria nem associa controles virtuais aos controles conectados que usam este perfil. A alteração é aplicada ao salvar o perfil.</value>
   </data>
   <data name="EmulatedController" xml:space="preserve">
-    <value>Controlador emulado</value>
+    <value>Controle Emulado</value>
   </data>
   <data name="OutContNotice" xml:space="preserve">
-    <value>Selecione o tipo de controlador virtual de saída (Aplicável ao salvo do perfil)</value>
+    <value>Selecione o tipo de controle virtual de saída. A alteração será aplicada ao salvar o perfil.</value>
   </data>
   <data name="VirtualControllerSettings" xml:space="preserve">
-    <value>Configurações do Controlador Virtual</value>
+    <value>Configurações do Controle Virtual</value>
   </data>
   <data name="ChangeOnNewDeviceConn" xml:space="preserve">
-    <value>Mudanças se aplicam à nova conexão do dispositivo</value>
+    <value>As alterações entram em vigor quando um novo dispositivo é conectado.</value>
   </data>
   <data name="StickFuzzTooltip" xml:space="preserve">
-    <value>Fuzz especifica o número mínimo de unidades que a varinha analógica move, na zona ativa, antes que a saída seja registrada como alterada no mapeador.Esta configuração pode ser útil para varetas usadas que não podem manter uma posição constante.</value>
+    <value>Fuzz define o número mínimo de unidades que o analógico precisa se mover dentro da zona ativa para que o mapeador registre uma alteração na saída. Essa configuração pode ser útil para analógicos desgastados que não conseguem manter uma posição constante. O valor é expresso em unidades brutas do analógico.</value>
   </data>
   <data name="StickMaxOutputForceTooltip" xml:space="preserve">
-    <value>Sempre aplicar a configuração de saída máxima. Útil para 100% de saída máxima e confinando o valor a um valor de saída circular</value>
+    <value>Sempre aplica a configuração de saída máxima. Útil para manter a saída máxima em 100% e limitar o valor a um formato circular.</value>
   </data>
   <data name="StickMaxOutputTooltip" xml:space="preserve">
-    <value>Em algumas situações, pode ser útil limitar o valor máximo que é produzido pelo pin analógico de saída.</value>
+    <value>Em algumas situações, pode ser útil limitar o valor máximo enviado pelo analógico de saída. A configuração Saída Máxima permite limitar o valor final enviado pelo analógico.</value>
   </data>
   <data name="AntiDeadzoneTooltip" xml:space="preserve">
-    <value>Um anti-deadzone atua como um offset para uso com um eixo para denotar o valor de saída mínimo gerado depois que um eixo deixou sua zona morta atribuída. Isto é principalmente destinado a ajudar com o mapeamento de um eixo para o valor de zona morta atribuída usado para um eixo em um jogo de vídeo. Por exemplo, a zona morta atribuída típica para XInput LS em um jogo de vídeo é de cerca de 8000 (25%). Com nenhuma anti-deadzone atribuída, um eixo teria que se mover além da zona morta atribuída no DS4Windows juntamente com a zona morta do eixo atribuído do jogo.</value>
+    <value>O recurso anti-deadzone funciona como um deslocamento aplicado a um eixo para definir o valor mínimo de saída gerado assim que o eixo sai da zona morta configurada. Ele serve principalmente para mapear um eixo ao valor de zona morta usado pelo jogo. Por exemplo, a zona morta típica do analógico esquerdo (LS) em um jogo que usa XInput é cerca de 8000 (25%). Sem uma configuração de anti-deadzone, o eixo precisaria ultrapassar tanto a zona morta definida no DS4Windows quanto a zona morta do eixo configurada no jogo.</value>
   </data>
   <data name="StickInputCurveTooltip" xml:space="preserve">
-    <value>Tente aplicar uma curva baseada em coordenadas de entrada brutas antes de qualquer informação da zona morta ser aplicada.</value>
+    <value>CONFIGURAÇÃO ANTIGA E OBSOLETA. Tenta aplicar uma curva com base nas coordenadas brutas de entrada antes de aplicar qualquer informação da zona morta. Comportamento inconsistente.</value>
   </data>
   <data name="TouchpadMinThresholdTooltip" xml:space="preserve">
-    <value>Minima viagem de saída calculada antes de um evento do Mouse ser enviado para o sistema</value>
+    <value>Deslocamento mínimo calculado antes de enviar um evento do mouse ao sistema.</value>
   </data>
   <data name="TouchpadRotationTooltip" xml:space="preserve">
-    <value>Ajusta um deslizamento do touchpad a um ângulo de rotação dado. Útil quando um deslizamento normal do touchpad não é uma linha reta ao longo. Valores permitem um intervalo de -180 a 180. O padrão é 0.</value>
+    <value>Ajusta o movimento de deslizar no touchpad por um ângulo de rotação definido. Útil quando um deslize normal no touchpad não segue uma linha reta. O intervalo permitido é de -180 a 180. O valor padrão é 0.</value>
   </data>
   <data name="TouchpadSlideTooltip" xml:space="preserve">
-    <value>Sensibilidade usada para envolver uma ação Multi-Touch Mouse Wheel Scroll</value>
+    <value>Sensibilidade usada para acionar a ação Rolagem da Roda do Mouse multitoque.</value>
   </data>
   <data name="TouchpadTapTooltip" xml:space="preserve">
-    <value>Ativar o Mouse Clique à esquerda com um Touchpad Tap. O intervalo de tempo máximo é definido em (valor * 2) ms.</value>
+    <value>Ativa o clique esquerdo do mouse ao tocar no Touchpad. O intervalo máximo é definido como (valor * 2) ms.</value>
   </data>
   <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
-    <value>Adiciona impulso a um swipe do Touchpad uma vez que um dedo é levantado. Adiciona mais viagem do cursor do mouse do que seria possível com o espaço confinado no Touchpad</value>
+    <value>Adiciona impulso ao deslizar no Touchpad quando o dedo é levantado, aumentando o deslocamento do cursor do mouse além do que seria possível com o espaço limitado do touchpad.</value>
   </data>
   <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
-    <value>Adicione fricção à Trackball virtual. A fricção reduzida aumentará o tempo de viagem do cursor final do mouse</value>
+    <value>Adiciona atrito à Trackball virtual. Reduzir o atrito aumenta o tempo de deslocamento do cursor do mouse.</value>
   </data>
   <data name="StickOuterBindDeadTooltip" xml:space="preserve">
-    <value>Limiar para quando uma ação vai disparar</value>
+    <value>Limite para o acionamento da ação</value>
   </data>
   <data name="StickOuterBindInvertTooltip" xml:space="preserve">
-    <value>Tenha fogo externo antes de atingir um limiar. Ação liberta uma vez que o limiar foi ultrapassado</value>
+    <value>Faz a ação de limite externo ser acionada antes de atingir o limite. A ação é liberada quando o limite é ultrapassado.</value>
   </data>
   <data name="StickOuterBindTooltip" xml:space="preserve">
-    <value>Ação para executar quando a viagem do bastão atinge um treshold. Útil para mapear as chaves para ações de Walk ou Sprint. Inverter casodes a ação para disparar até o limite</value>
+    <value>Ação a executar quando o analógico ultrapassar um limite de deslocamento. Útil para mapear teclas para ações de Caminhar ou Correr. A opção Inverter faz a ação ser acionada até o limite.</value>
   </data>
   <data name="SASteeringWheelFuzzTooltip" xml:space="preserve">
-    <value>Fuzz especifica o número mínimo de unidades de dispositivo, na zona ativa, que o Accel deve ser girado antes que a saída seja registrada como alterada no mapeador.</value>
+    <value>Fuzz define o número mínimo de unidades do dispositivo, dentro da zona ativa, pelo qual o Accel precisa girar para que o mapeador registre uma alteração na saída. O valor é expresso em unidades brutas do Accel.</value>
   </data>
   <data name="StickRotationTooltip" xml:space="preserve">
-    <value>+ = Clockwise. - = Counter-clockwise. A configuração de rotação destina-se a ajudar a corrigir a orientação de uma vara analógica se o seu polegar for ligeiramente deslocado ao mover uma vara analógica. Por exemplo, o polegar pode ser ligeiramente deslocado do centro quando a vara analógica for movida completamente para o norte. Os meus polegares deslocam-se ligeiramente para a direita ao mover uma vara analógica totalmente para o norte devido à forma como as minhas mãos agarram a DS4. O valor utilizado denota o número de graus usado para ajustar o valor de saída do eixo final. Os valores permitem variar de -180 a 180. O padrão é 0.</value>
+    <value>+ = Sentido horário. - = Sentido anti-horário. A configuração de rotação ajuda a corrigir a orientação de um analógico quando o polegar fica ligeiramente deslocado ao movimentá-lo. Por exemplo, o polegar pode ficar um pouco fora do centro quando o analógico é movido totalmente para cima. Meus polegares se deslocam um pouco para a direita ao mover o analógico totalmente para cima, devido à forma como seguro o DS4. O valor define quantos graus serão usados para ajustar a saída final do eixo. O intervalo permitido é de -180 a 180. O valor padrão é 0.</value>
   </data>
   <data name="TouchpadJitterCompTooltip" xml:space="preserve">
-    <value>Reduz o movimento acidental do cursor do mouse quando se mantém uma posição predominantemente fixa no Touchpad</value>
+    <value>Reduz a sensibilidade a pequenos movimentos do Touchpad e evita movimentos acidentais do cursor quando o dedo permanece praticamente parado.</value>
   </data>
   <data name="DS4BTPollRate" xml:space="preserve">
-    <value>DS4 BT Taxa de Poll</value>
+    <value>Taxa de Atualização Bluetooth do DS4</value>
   </data>
   <data name="DS4LightbarPassthruDisabled" xml:space="preserve">
-    <value>Característica atualmente desativada no aplicativo devido a problemas de driver.Esperamos que os problemas sejam corrigidos em uma atualização futura.</value>
+    <value>Recurso desativado no aplicativo devido a problemas com o driver. Esperamos que sejam corrigidos em uma atualização futura.</value>
   </data>
   <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
-    <value>Uso de força de ambos os níveis de força % (General e DualSense specifc)</value>
+    <value>Forçar o Uso de Ambos os Níveis de Intensidade (%) (Geral e Específico do DualSense)</value>
   </data>
   <data name="DualSRumbleModeDisabled" xml:space="preserve">
     <value>deficiência</value>

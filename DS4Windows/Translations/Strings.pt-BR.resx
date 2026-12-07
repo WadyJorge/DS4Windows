@@ -459,7 +459,7 @@
     <value>Deslocamento mínimo calculado antes de enviar um evento do mouse ao sistema.</value>
   </data>
   <data name="TouchpadRotationTooltip" xml:space="preserve">
-    <value>Ajusta o movimento de deslizar no touchpad por um ângulo de rotação definido. Útil quando um deslize normal no touchpad não segue uma linha reta. O intervalo permitido é de -180 a 180. O valor padrão é 0.</value>
+    <value>Ajusta o movimento de deslizar no Touchpad por um ângulo de rotação definido. Útil quando um deslize normal no Touchpad não segue uma linha reta. O intervalo permitido é de -180 a 180. O valor padrão é 0.</value>
   </data>
   <data name="TouchpadSlideTooltip" xml:space="preserve">
     <value>Sensibilidade usada para acionar a ação Rolagem da Roda do Mouse multitoque.</value>
@@ -468,7 +468,7 @@
     <value>Ativa o clique esquerdo do mouse ao tocar no Touchpad. O intervalo máximo é definido como (valor * 2) ms.</value>
   </data>
   <data name="TouchpadTrackballEnableTooltip" xml:space="preserve">
-    <value>Adiciona impulso ao deslizar no Touchpad quando o dedo é levantado, aumentando o deslocamento do cursor do mouse além do que seria possível com o espaço limitado do touchpad.</value>
+    <value>Adiciona impulso ao deslizar no Touchpad quando o dedo é levantado, aumentando o deslocamento do cursor do mouse além do que seria possível com o espaço limitado do Touchpad.</value>
   </data>
   <data name="TouchpadTrackballFrictionTooltip" xml:space="preserve">
     <value>Adiciona atrito à Trackball virtual. Reduzir o atrito aumenta o tempo de deslocamento do cursor do mouse.</value>

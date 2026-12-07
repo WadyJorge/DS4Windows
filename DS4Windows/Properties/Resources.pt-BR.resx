@@ -258,7 +258,7 @@
     <value>Instalando...</value>
   </data>
   <data name="Jitter" xml:space="preserve">
-    <value>Use o Sixaxis para ajudar a calcular o movimento do touchpad</value>
+    <value>Use o Sixaxis para ajudar a calcular o movimento do Touchpad</value>
   </data>
   <data name="KeepThisSize" xml:space="preserve">
     <value>Manter Este Tamanho de Janela Após Fechar</value>
@@ -447,7 +447,7 @@
     <value>Deslizar para a Direita</value>
   </data>
   <data name="SwipeTouchpad" xml:space="preserve">
-    <value>Deslizar no touchpad para alterar perfis</value>
+    <value>Deslizar no Touchpad para alterar perfis</value>
   </data>
   <data name="SwipeUp" xml:space="preserve">
     <value>Deslizar para Cima</value>
@@ -480,16 +480,16 @@
     <value>Inclinar para Cima</value>
   </data>
   <data name="TouchpadMovementOff" xml:space="preserve">
-    <value>O movimento do touchpad está desativado</value>
+    <value>O movimento do Touchpad está desativado</value>
   </data>
   <data name="TouchpadMovementOn" xml:space="preserve">
-    <value>O movimento do touchpad está ativado</value>
+    <value>O movimento do Touchpad está ativado</value>
   </data>
   <data name="TouchpadOffTip" xml:space="preserve">
-    <value>Reative pressionando PS + touchpad</value>
+    <value>Reative pressionando PS + Touchpad</value>
   </data>
   <data name="TwoFingerSwipe" xml:space="preserve">
-    <value>Deslize com dois dedos para a esquerda ou direita no touchpad</value>
+    <value>Deslize com dois dedos para a esquerda ou direita no Touchpad</value>
   </data>
   <data name="TypeNewName" xml:space="preserve">
     <value>Digite o novo nome aqui</value>
@@ -537,7 +537,7 @@
     <value>Arquivos XML (*.xml)</value>
   </data>
   <data name="EnableTouchToggle" xml:space="preserve">
-    <value>Permitir ativar ou desativar a função de mouse do touchpad com PS + clique no touchpad.</value>
+    <value>Permitir ativar ou desativar a função de mouse do Touchpad com PS + Clique no Touchpad.</value>
   </data>
   <data name="UdpServer" xml:space="preserve">
     <value>Ativa o servidor UDP. Endereço e porta de escuta do servidor. Opções de endereço: 127.0.0.1 somente para localhost | 0.0.0.0 todos os endereços | Nome de host ou endereço IP específico.</value>

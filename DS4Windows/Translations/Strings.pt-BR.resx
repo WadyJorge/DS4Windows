@@ -498,10 +498,10 @@
     <value>Recurso desativado no aplicativo devido a problemas com o driver. Esperamos que sejam corrigidos em uma atualização futura.</value>
   </data>
   <data name="DualSRumbleForceGenericRescale" xml:space="preserve">
-    <value>Forçar o Uso de Ambos os Níveis de Intensidade (%) (Geral e Específico do DualSense)</value>
+    <value>Forçar o uso dos dois níveis de intensidade (%) (geral e específico do DualSense)</value>
   </data>
   <data name="DualSRumbleModeDisabled" xml:space="preserve">
-    <value>deficiência</value>
+    <value>Desativado</value>
   </data>
   <data name="DualSRumbleModeAccurate" xml:space="preserve">
     <value>Precisão</value>
@@ -510,211 +510,233 @@
     <value>Legado</value>
   </data>
   <data name="DualSRumbleModeNPowerLevelTxt" xml:space="preserve">
-    <value>Modo Rumble e nível de força:</value>
+    <value>Modo de vibração e nível de força:</value>
   </data>
   <data name="DualSRumbleModePassthru" xml:space="preserve">
-    <value>Passeio</value>
+    <value>Modo Direto</value>
   </data>
   <data name="DualSRumbleSpecificSettings" xml:space="preserve">
-    <value>DualSense configurações específicas de rumble</value>
+    <value>Configurações específicas de vibração do DualSense</value>
   </data>
   <data name="DualSRumbleForceGenericRescale_Tip" xml:space="preserve">
-    <value>Recomendado para ser deixado DISABLE. - Desativado: rumble será redescalado nativamente pelo controlador de acordo com o nível de potência definido (melhor qualidade) - Ativado: tanto DS4Windows genérico rumble rescale e controle nativo do DualSense estará ativo</value>
+    <value>Recomendado manter DESATIVADO.
+
+- Desativado: a vibração será recalibrada nativamente pelo controle de acordo com o nível de potência definido (melhor qualidade)
+
+- Ativado: o recálculo genérico de vibração do DS4Windows e o controle nativo do DualSense estarão ativos</value>
   </data>
   <data name="DualSRumbleModes_Tip" xml:space="preserve">
-    <value>Modo Preciso (recomendado): - Melhor replica a sensação de rumble do controlador DualShock 4/Xbox 360 - Executa com mais precisão os efeitos de rumble pretendidos do jogo - Rumble tem mais profundidade.Dentro do mesmo nível de potência há uma maior diferença entre min e max na ativação de rumble no jogo, variando de baixo real até a força máxima do nível de potência definido Modo Legacy: - Overral mais forte, mas sem profundidade - Tem uma sensação "mais afiada" - A ativação min e max no jogo será, respectivamente, apenas ligeiramente abaixo e ligeiramente acima da força do nível de potência escolhido Desabilitado: - Desabilita completamente o rumble</value>
+    <value>Modo Preciso (recomendado):
+- Reproduz melhor a sensação de vibração dos controles DualShock 4/Xbox 360
+- Executa com mais precisão os efeitos de vibração previstos pelo jogo
+- A vibração tem mais profundidade. Com o mesmo nível de potência, há uma diferença maior entre os valores mínimo e máximo de vibração no jogo,
+variando de um nível muito baixo até a força máxima do nível de potência definido
+
+Modo Legado:
+- Geralmente mais forte, mas sem profundidade
+- Tem uma sensação "mais intensa"
+- Os valores mínimo e máximo de ativação no jogo ficarão, respectivamente, um pouco abaixo e um pouco acima da força escolhida no nível de potência
+
+Desativado:
+- Desativa completamente a vibração</value>
   </data>
   <data name="DualSRumblePowerLevel_Tip" xml:space="preserve">
-    <value>DualSense's native rumble Power Level rescaler. - Quando no Modo Exato, o rumble's [ min // max ] será [ 1% /// Escolhido Nível de Potência ] - Exemplo (62%): [ min = 1% /// max = 62% ] - Quando no Modo Legacy, o rumble's [ min /// max ] será aproximadamente [ Power Level - 12% /// Power Level + 12% ] - Exemplo (62%): [ min = 50% /// max = 74% ]</value>
+    <value>Recálculo nativo do nível de potência da vibração do DualSense.
+
+- No Modo Preciso, os valores [ mínimo // máximo ] da vibração serão [ 1% /// nível de potência escolhido ]
+    - Exemplo (62%): [ mínimo = 1% /// máximo = 62% ]
+
+- No Modo Legado, os valores [ mínimo /// máximo ] da vibração serão aproximadamente [ nível de potência - 12% /// nível de potência + 12% ]
+    - Exemplo (62%): [ mínimo = 50% /// máximo = 74% ]</value>
   </data>
   <data name="Accept" xml:space="preserve">
-    <value>aceitar</value>
+    <value>Aceitar</value>
   </data>
   <data name="Black" xml:space="preserve">
-    <value>Negro</value>
+    <value>Preto</value>
   </data>
   <data name="Colored" xml:space="preserve">
-    <value>Coloração</value>
+    <value>Colorido</value>
   </data>
   <data name="Default" xml:space="preserve">
-    <value>defeitos</value>
+    <value>Padrão</value>
   </data>
   <data name="DeviceType" xml:space="preserve">
     <value>Tipo de dispositivo</value>
   </data>
   <data name="DisconnectFromBtWhenStopping" xml:space="preserve">
-    <value>Desconecte-se do BT quando parar</value>
+    <value>Desconectar do Bluetooth ao parar</value>
   </data>
   <data name="Dynamic" xml:space="preserve">
-    <value>Dinâmica</value>
+    <value>Dinâmico</value>
   </data>
   <data name="FlashLightbarAtHighLatency" xml:space="preserve">
-    <value>Flash Lightbar em alta latência</value>
+    <value>Piscar a barra de luz com alta latência</value>
   </data>
   <data name="HideDS4Controller" xml:space="preserve">
-    <value>Use HidHide para evitar a dupla entrada</value>
+    <value>Usar HidHide para evitar entrada dupla</value>
   </data>
   <data name="HotkeysAbout" xml:space="preserve">
-    <value>Hotkeys / Sobre</value>
+    <value>Atalhos/Sobre</value>
   </data>
   <data name="IconChoice" xml:space="preserve">
     <value>Escolha do ícone</value>
   </data>
   <data name="MinimizeToTaskbar" xml:space="preserve">
-    <value>Minimizar a tarefa</value>
+    <value>Minimizar para a barra de tarefas</value>
   </data>
   <data name="MinimizeToTaskbarTip" xml:space="preserve">
-    <value>Minimizar para Taskbar em vez de System Tray</value>
+    <value>Minimizar para a Barra de Tarefas em vez da Área de Notificação</value>
   </data>
   <data name="OutputSlots" xml:space="preserve">
-    <value>Slots de saída</value>
+    <value>Slots de Saída</value>
   </data>
   <data name="Permanent" xml:space="preserve">
     <value>Permanente</value>
   </data>
   <data name="Plug" xml:space="preserve">
-    <value>Plugem</value>
+    <value>Conectar</value>
   </data>
   <data name="RevertToDefaultProfileOnUnknown" xml:space="preserve">
-    <value>Voltar para o perfil padrão em desconhecido</value>
+    <value>Voltar ao perfil padrão quando o programa não for reconhecido</value>
   </data>
   <data name="ShowAutoProfileDebugMessages" xml:space="preserve">
-    <value>Mostrar mensagens de debug auto-profile</value>
+    <value>Mostrar mensagens de depuração dos perfis automáticos</value>
   </data>
   <data name="SwipeTouchpadToSwitchProfiles" xml:space="preserve">
-    <value>Swipe Touchpad para trocar perfis</value>
+    <value>Deslizar no Touchpad para alternar perfis</value>
   </data>
   <data name="TurnOffDS4WindowsTemporarily" xml:space="preserve">
-    <value>Desligue temporariamente o DS4Windows</value>
+    <value>Desativar o DS4Windows temporariamente</value>
   </data>
   <data name="Unplug" xml:space="preserve">
     <value>Desligar</value>
   </data>
   <data name="White" xml:space="preserve">
-    <value>branco</value>
+    <value>Branco</value>
   </data>
   <data name="AppTheme" xml:space="preserve">
-    <value>Aplicação temática</value>
+    <value>Tema do Aplicativo</value>
   </data>
   <data name="CheckEvery" xml:space="preserve">
-    <value>Verifique cada</value>
+    <value>Verificar a cada</value>
   </data>
   <data name="OscServerHeading" xml:space="preserve">
     <value>Controle e Monitoramento Externo OSC</value>
   </data>
   <data name="EnableOscServer" xml:space="preserve">
-    <value>Ativar um servidor de controle</value>
+    <value>Ativar Servidor de Controle</value>
   </data>
   <data name="EnableInterpretingOscMonitoring" xml:space="preserve">
-    <value>Interpretação de mensagens de monitoramento</value>
+    <value>Interpretar Mensagens de Monitoramento</value>
   </data>
   <data name="EnableOscSender" xml:space="preserve">
-    <value>Permite o serviço de monitoramento</value>
+    <value>Ativar Serviço de Monitoramento</value>
   </data>
   <data name="ControllerSupportDS4" xml:space="preserve">
-    <value>Suporte ao controlador DualShock 4</value>
+    <value>Suporte ao DualShock 4</value>
   </data>
   <data name="ControllerSupportDualSense" xml:space="preserve">
-    <value>Suporte ao controlador DualSense / Edge</value>
+    <value>Suporte ao DualSense / Edge</value>
   </data>
   <data name="ControllerSupportJoyCon" xml:space="preserve">
-    <value>Suporte ao controlador Joy-Con</value>
+    <value>Suporte ao Joy-Con</value>
   </data>
   <data name="ControllerSupportSwitchPro" xml:space="preserve">
-    <value>Suporte ao controlador Switch Pro</value>
+    <value>Suporte ao Switch Pro</value>
   </data>
   <data name="Copycat" xml:space="preserve">
-    <value>Cópia</value>
+    <value>Clonagem</value>
   </data>
   <data name="CopycatTip" xml:space="preserve">
-    <value>Altere algumas bandeiras usadas para um controlador DS4 não Sony. Pode corrigir o suporte ao rumble e à barra de luz para alguns clones DS4 de terceiros</value>
+    <value>Altera algumas opções usadas para controles DS4 não oficiais da Sony. Pode corrigir o suporte à vibração e à barra de luz em alguns clones de DS4 de terceiros</value>
   </data>
   <data name="Dark" xml:space="preserve">
-    <value>escuro</value>
+    <value>Escuro</value>
   </data>
   <data name="Days" xml:space="preserve">
     <value>Dias</value>
   </data>
   <data name="DetectedControllers" xml:space="preserve">
-    <value>Controladores detetados</value>
+    <value>Controles Detectados</value>
   </data>
   <data name="DeviceOptions" xml:space="preserve">
-    <value>Opções de dispositivos</value>
+    <value>Opções do Dispositivo</value>
   </data>
   <data name="EnableVerboseLog" xml:space="preserve">
-    <value>Permite verbalização</value>
+    <value>Ativar registro detalhado</value>
   </data>
   <data name="EnableVerboseLogTip" xml:space="preserve">
-    <value>Mostrar mensagens de registo adicionais quando um gamepad está conectado</value>
+    <value>Mostra mensagens adicionais de registro quando um controle estiver conectado</value>
   </data>
   <data name="Hours" xml:space="preserve">
     <value>Horas</value>
   </data>
   <data name="UseCustomSteamFolder" xml:space="preserve">
-    <value>Utilize o Steam Folder</value>
+    <value>Usar uma pasta personalizada do Steam</value>
   </data>
   <data name="Utils" xml:space="preserve">
-    <value>Utilidade</value>
+    <value>Utilitários</value>
   </data>
   <data name="Program" xml:space="preserve">
-    <value>Programação</value>
+    <value>Programa</value>
   </data>
   <data name="RunAs" xml:space="preserve">
-    <value>Correr como</value>
+    <value>Executar como</value>
   </data>
   <data name="Task" xml:space="preserve">
     <value>Tarefa</value>
   </data>
   <data name="GyroTriggerJitterCompensationTooltip" xml:space="preserve">
-    <value>Adicionar tropeço adicional no final baixo da curva para explicar o agitado do dispositivo</value>
+    <value>Adiciona limitação adicional na parte baixa da curva para compensar a trepidação do dispositivo</value>
   </data>
   <data name="WakeupFromSuspend" xml:space="preserve">
-    <value>Despertar da suspensão</value>
+    <value>Retomar após suspensão</value>
   </data>
   <data name="ControllerSupportDS3" xml:space="preserve">
     <value>Suporte ao controlador DualShock 3</value>
   </data>
   <data name="FirstLaunch.DeviceIntroText" xml:space="preserve">
-    <value>Devido a outros mappers que permitem suporte para vários tipos de dispositivo por padrão (Steam Input), o DS4Windows só permite suporte para leitura de controladores DS4 por padrão. Você pode especificar suporte para mappers para outros tipos de dispositivo suportados aqui.</value>
+    <value>Como outros mapeadores ativam o suporte a vários tipos de dispositivo por padrão (Steam Input), o DS4Windows ativa apenas o suporte à leitura de controles DS4 por padrão. Aqui você pode ativar o suporte de mapeamento para outros tipos de dispositivo compatíveis. Tome cuidado ao usar o DS4Windows enquanto outros mapeadores possíveis estiverem em execução ao mesmo tempo.</value>
   </data>
   <data name="FirstLaunch.DS3EnableCkbLabel" xml:space="preserve">
-    <value>Suporte para dispositivos DS3</value>
+    <value>Suporte a dispositivos DS3</value>
   </data>
   <data name="FirstLaunch.DS3EnableText" xml:space="preserve">
-    <value>Suporte para controladores DualShock 3 (PS3). Requer o driver DsHidMini da Nefarius.</value>
+    <value>Suporte a controles DualShock 3 (PS3). Requer o driver DsHidMini do Nefarius.</value>
   </data>
   <data name="FirstLaunch.DS4EnableCkbLabel" xml:space="preserve">
-    <value>Suporte para dispositivos DS4</value>
+    <value>Suporte a Dispositivos DS4</value>
   </data>
   <data name="FirstLaunch.DS4EnableText" xml:space="preserve">
-    <value>Suporte para controladores DualShock 4</value>
+    <value>Suporte a controles DualShock 4 conhecidos</value>
   </data>
   <data name="FirstLaunch.DSEnableCkbLabel" xml:space="preserve">
-    <value>Suporte ao dispositivo DualSense</value>
+    <value>Suporte a dispositivos DualSense</value>
   </data>
   <data name="FirstLaunch.DSEnableText" xml:space="preserve">
-    <value>Suporte para controladores DualSense (PS5). modelo base e DS Edge</value>
+    <value>Suporte a controles DualSense (PS5). Modelo base e DualSense Edge</value>
   </data>
   <data name="FirstLaunch.Header" xml:space="preserve">
-    <value>Suporte a Mapas de Dispositivos</value>
+    <value>Suporte de Mapeamento dos Dispositivos Ativados</value>
   </data>
   <data name="FirstLaunch.JoyConEnableCkbLabel" xml:space="preserve">
-    <value>Suporte para dispositivos JoyCon</value>
+    <value>Suporte a dispositivos Joy-Con</value>
   </data>
   <data name="FirstLaunch.JoyConEnableText" xml:space="preserve">
-    <value>Suporte para controladores JoyCon (Nintendo Switch)</value>
+    <value>Suporte a controles Joy-Con (Nintendo Switch)</value>
   </data>
   <data name="FirstLaunch.SwitchProEnableCkbLabel" xml:space="preserve">
-    <value>Suporte ao Switch Pro</value>
+    <value>Suporte a dispositivos Switch Pro</value>
   </data>
   <data name="FirstLaunch.SwitchProEnableText" xml:space="preserve">
-    <value>Suporte para controladores Switch Pro (Nintendo Switch)</value>
+    <value>Suporte a controles Switch Pro (Nintendo Switch)</value>
   </data>
   <data name="FirstLaunch.WinTitle" xml:space="preserve">
-    <value>Primeiro lançamento</value>
+    <value>Primeira execução</value>
   </data>
   <data name="AutoProfiles.DisplaySwitchVia" xml:space="preserve">
-    <value>Exibição do perfil Switch via</value>
+    <value>Exibir mudança de perfil via</value>
   </data>
   <data name="AutoProfiles.LogAndNotification" xml:space="preserve">
     <value>Log + Notificação</value>
@@ -723,280 +745,280 @@
     <value>Notificação</value>
   </data>
   <data name="Light" xml:space="preserve">
-    <value>Luzes</value>
+    <value>Claro</value>
   </data>
   <data name="ProfileEditor.VirtualDS4TrigOutput" xml:space="preserve">
-    <value>Modo de saída DS4 Trigger</value>
+    <value>Modo de Saída dos Gatilhos DS4</value>
   </data>
   <data name="Analog" xml:space="preserve">
-    <value>analógico</value>
+    <value>Analógico</value>
   </data>
   <data name="Buttons" xml:space="preserve">
     <value>Botões</value>
   </data>
   <data name="DS4OutputTriggersDefault" xml:space="preserve">
-    <value>Predefinição (Análogo + Botões)</value>
+    <value>Padrão (Analógico + Botões)</value>
   </data>
   <data name="DeadZone" xml:space="preserve">
-    <value>Área Morta</value>
+    <value>Zona Morta</value>
   </data>
   <data name="MaxZone" xml:space="preserve">
-    <value>Área Max</value>
+    <value>Zona Máxima</value>
   </data>
   <data name="AntiDeadZone" xml:space="preserve">
-    <value>Área Anti-Morte</value>
+    <value>Anti-Zona Morta</value>
   </data>
   <data name="Axial" xml:space="preserve">
     <value>Axial</value>
   </data>
   <data name="AxisConfig" xml:space="preserve">
-    <value>Axis Config</value>
+    <value>Configuração do Eixo</value>
   </data>
   <data name="Controls" xml:space="preserve">
-    <value>Controle</value>
+    <value>Controles</value>
   </data>
   <data name="Cubic" xml:space="preserve">
-    <value>Cubo</value>
+    <value>Cúbica</value>
   </data>
   <data name="DeadZone X" xml:space="preserve">
-    <value>Morte X</value>
+    <value>Zona Morta X</value>
   </data>
   <data name="DeadZone Y" xml:space="preserve">
-    <value>Morte e</value>
+    <value>Zona Morta Y</value>
   </data>
   <data name="DeadZoneType" xml:space="preserve">
     <value>Tipo de Zona Morta</value>
   </data>
   <data name="EaseoutCubic" xml:space="preserve">
-    <value>Easeout Cubo</value>
+    <value>Desaceleração Cúbica</value>
   </data>
   <data name="EaseoutQuad" xml:space="preserve">
-    <value>Avaliação Quad</value>
+    <value>Desaceleração Quadrática</value>
   </data>
   <data name="EnhancedPrecision" xml:space="preserve">
-    <value>Maior precisão</value>
+    <value>Precisão Aprimorada</value>
   </data>
   <data name="FlickStick" xml:space="preserve">
-    <value>Clique em Stick</value>
+    <value>Flick Stick</value>
   </data>
   <data name="Linear" xml:space="preserve">
-    <value>linearidade</value>
+    <value>Linear</value>
   </data>
   <data name="MaxOutput" xml:space="preserve">
-    <value>Max Produção</value>
+    <value>Saída Máxima</value>
   </data>
   <data name="MouseOffset" xml:space="preserve">
-    <value>Mouse offset</value>
+    <value>Deslocamento do Mouse</value>
   </data>
   <data name="MouseVerticalScale" xml:space="preserve">
     <value>Escala Vertical do Mouse</value>
   </data>
   <data name="OutputCurve" xml:space="preserve">
-    <value>Curva de saída</value>
+    <value>Curva de Saída</value>
   </data>
   <data name="OutputMode" xml:space="preserve">
-    <value>Modo de saída</value>
+    <value>Modo de Saída</value>
   </data>
   <data name="Quadratic" xml:space="preserve">
-    <value>Quadrante</value>
+    <value>Quadrática</value>
   </data>
   <data name="Radial" xml:space="preserve">
-    <value>Radialidade</value>
+    <value>Radial</value>
   </data>
   <data name="Sensitivity" xml:space="preserve">
     <value>Sensibilidade</value>
   </data>
   <data name="SixAxisAccel" xml:space="preserve">
-    <value>Seis eixos (acel)</value>
+    <value>Seis Eixos (Aceleração)</value>
   </data>
   <data name="SquareStick" xml:space="preserve">
-    <value>Quadrilho de Stick</value>
+    <value>Stick Quadrado</value>
   </data>
   <data name="VerticalScale" xml:space="preserve">
     <value>Escala Vertical</value>
   </data>
   <data name="AntiSnapback" xml:space="preserve">
-    <value>Com o Snapback</value>
+    <value>Anti-Snapback</value>
   </data>
   <data name="AntiSnapbackTiming" xml:space="preserve">
-    <value>Otimização do Snapback</value>
+    <value>Tempo do Anti-Snapback</value>
   </data>
   <data name="Touchpad" xml:space="preserve">
-    <value>TouchPad</value>
+    <value>Touchpad</value>
   </data>
   <data name="ViGEm117MinNeeded" xml:space="preserve">
     <value>Requer as versões VIIPER e USB/IP suportadas. Abra Configurações &gt; Controladores e selecione Instalar / Reparar VIIPER.</value>
   </data>
   <data name="AbsoluteMouse" xml:space="preserve">
-    <value>Rato Absoluto</value>
+    <value>Mouse Absoluto</value>
   </data>
   <data name="AbsoluteMouseOptions" xml:space="preserve">
-    <value>Opções de mouse absolutas</value>
+    <value>Opções do Mouse Absoluto</value>
   </data>
   <data name="AntiRadius" xml:space="preserve">
-    <value>Anti-rádio</value>
+    <value>Anti-Raio</value>
   </data>
   <data name="BindingWin.AbsMouse" xml:space="preserve">
-    <value>Rato Abs</value>
+    <value>Mouse Absoluto</value>
   </data>
   <data name="BindingWin.AbsMouseDown" xml:space="preserve">
-    <value>Abs Mouse para baixo</value>
+    <value>Mouse Absoluto para Baixo</value>
   </data>
   <data name="BindingWin.AbsMouseLeft" xml:space="preserve">
-    <value>Abs Mouse Esquerda</value>
+    <value>Mouse Absoluto para a Esquerda</value>
   </data>
   <data name="BindingWin.AbsMouseRight" xml:space="preserve">
-    <value>Abs Mouse Direito</value>
+    <value>Mouse Absoluto para a Direita</value>
   </data>
   <data name="BindingWin.AbsMouseUp" xml:space="preserve">
-    <value>Abs Mouse para cima</value>
+    <value>Mouse Absoluto para Cima</value>
   </data>
   <data name="BindingWin.ChangeLight" xml:space="preserve">
-    <value>Mudança de luz</value>
+    <value>Alterar Luz</value>
   </data>
   <data name="BindingWin.ChangeMouseSensitivity" xml:space="preserve">
-    <value>Alterar a sensibilidade do mouse</value>
+    <value>Alterar Sensibilidade do Mouse</value>
   </data>
   <data name="BindingWin.KeyAndRelMouse" xml:space="preserve">
-    <value>KB e Rel Mouse</value>
+    <value>Teclado e Mouse Relativo</value>
   </data>
   <data name="BindingWin.KeyboardAndMouse" xml:space="preserve">
     <value>Teclado e Mouse</value>
   </data>
   <data name="BindingWin.MacroOn" xml:space="preserve">
-    <value>Macro On, Selecione uma chave para desativar, ou feche esta janela para salvar</value>
+    <value>Macro ativada. Escolha uma tecla para desativar ou feche esta janela para salvar</value>
   </data>
   <data name="BindingWin.RecordAMacro" xml:space="preserve">
-    <value>Conheça o Macro</value>
+    <value>Gravar uma Macro</value>
   </data>
   <data name="BindingWin.SelectShiftTrigger" xml:space="preserve">
-    <value>Selecione o Shift Trigger</value>
+    <value>Selecionar o Gatilho Shift</value>
   </data>
   <data name="Confirm" xml:space="preserve">
-    <value>Confirmação</value>
+    <value>Confirmar</value>
   </data>
   <data name="ControllerRegOptWin.EnableHomeLED" xml:space="preserve">
-    <value>Instalação de LED em casa</value>
+    <value>Ativar LED Home</value>
   </data>
   <data name="ControllerRegOptWin.JoinedGyroProvider" xml:space="preserve">
-    <value>Conheça o fornecedor Gyro</value>
+    <value>Provedor de Giroscópio Combinado</value>
   </data>
   <data name="ControllerRegOptWin.LinkMode" xml:space="preserve">
-    <value>Link de Moda</value>
+    <value>Modo de Conexão</value>
   </data>
   <data name="ControllerRegOptWin.MuteLEDMode" xml:space="preserve">
-    <value>Dicas de Moda LED</value>
+    <value>Modo do LED de Mudo</value>
   </data>
   <data name="ControllerRegOptWin.PlayerLEDMode" xml:space="preserve">
-    <value>Jogo do Modo LED</value>
+    <value>Modo do LED do Jogador</value>
   </data>
   <data name="ControllerRegOptWin.WinTitle" xml:space="preserve">
-    <value>Tipo de Controle Opções</value>
+    <value>Opções do Tipo de Controle</value>
   </data>
   <data name="DeltaAcceleration" xml:space="preserve">
     <value>Aceleração Delta</value>
   </data>
   <data name="DirectionalSwipe" xml:space="preserve">
-    <value>Direção Swipe</value>
+    <value>Deslizamento Direcional</value>
   </data>
   <data name="EasingDuration" xml:space="preserve">
-    <value>Alívio de duração</value>
+    <value>Duração da Suavização</value>
   </data>
   <data name="Enabled" xml:space="preserve">
-    <value>Permitido</value>
+    <value>Ativado</value>
   </data>
   <data name="EnableTouchpadToggle" xml:space="preserve">
-    <value>Ativar o Touchpad Toggle</value>
+    <value>Ativar Alternância do Touchpad</value>
   </data>
   <data name="Extra" xml:space="preserve">
     <value>Extra</value>
   </data>
   <data name="FirstLaunch.DeviceSupport" xml:space="preserve">
-    <value>Dispositivos de suporte</value>
+    <value>Suporte a Dispositivos</value>
   </data>
   <data name="FlashRate" xml:space="preserve">
-    <value>Taxa de Flash</value>
+    <value>Taxa de Piscada</value>
   </data>
   <data name="FullBtnPull" xml:space="preserve">
-    <value>Título Btn Pull</value>
+    <value>Puxada Completa do Botão</value>
   </data>
   <data name="Fuzz" xml:space="preserve">
-    <value>Fuzzão</value>
+    <value>Distorção</value>
   </data>
   <data name="GyroControlsAccel" xml:space="preserve">
-    <value>Atividades de Controle (Accel)</value>
+    <value>Controles (Aceleração)</value>
   </data>
   <data name="Heavy" xml:space="preserve">
-    <value>pesado</value>
+    <value>Pesado</value>
   </data>
   <data name="Height" xml:space="preserve">
     <value>Altura</value>
   </data>
   <data name="HipFireDelay" xml:space="preserve">
-    <value>Hip Fire atraso</value>
+    <value>Atraso do Tiro Sem Mirar</value>
   </data>
   <data name="ID" xml:space="preserve">
     <value>ID</value>
   </data>
   <data name="IdleDisconnect" xml:space="preserve">
-    <value>Idem desconectado</value>
+    <value>Desconectar quando Inativo</value>
   </data>
   <data name="LangPackControl.UseLangPack" xml:space="preserve">
-    <value>Use o pacote de linguagem</value>
+    <value>Usar pacote de idioma</value>
   </data>
   <data name="LaunchProgramWithProfile" xml:space="preserve">
-    <value>Lançamento do programa com perfil</value>
+    <value>Iniciar programa com perfil</value>
   </data>
   <data name="Lightbar" xml:space="preserve">
-    <value>Iluminação</value>
+    <value>Barra de Luz</value>
   </data>
   <data name="LinkProfileId" xml:space="preserve">
-    <value>Perfil do Link/ID</value>
+    <value>Vincular Perfil/ID</value>
   </data>
   <data name="MainWin.AbsDisplayMonitor" xml:space="preserve">
-    <value>Monitor de exibição ABS</value>
+    <value>Monitor de exibição Absoluta</value>
   </data>
   <data name="MainWin.EnableServer" xml:space="preserve">
-    <value>Ativar um servidor</value>
+    <value>Ativar Servidor</value>
   </data>
   <data name="MainWin.OneEuroBeta" xml:space="preserve">
-    <value>Um Euro Beta</value>
+    <value>Beta do One Euro</value>
   </data>
   <data name="MainWin.OneEuroMinCutoff" xml:space="preserve">
-    <value>1 Euro min cutoff</value>
+    <value>Frequência de corte mínima do One Euro</value>
   </data>
   <data name="MaxTravel" xml:space="preserve">
-    <value>Max Viajando</value>
+    <value>Deslocamento Máximo</value>
   </data>
   <data name="MinFactor" xml:space="preserve">
-    <value>Meu fator</value>
+    <value>Fator Mínimo</value>
   </data>
   <data name="MinTravel" xml:space="preserve">
-    <value>Minha viagem</value>
+    <value>Deslocamento Mínimo</value>
   </data>
   <data name="Mode" xml:space="preserve">
-    <value>A Moda</value>
+    <value>Modo</value>
   </data>
   <data name="Mouse" xml:space="preserve">
-    <value>rato</value>
+    <value>Mouse</value>
   </data>
   <data name="MouseAcceleration" xml:space="preserve">
-    <value>Aceleração do mouse</value>
+    <value>Aceleração do Mouse</value>
   </data>
   <data name="MouseJoystick" xml:space="preserve">
-    <value>Mouse com joystick</value>
+    <value>Mouse com Joystick</value>
   </data>
   <data name="MouseSensitivity" xml:space="preserve">
-    <value>Sensibilidade do rato</value>
+    <value>Sensibilidade do Mouse</value>
   </data>
   <data name="Multiplier" xml:space="preserve">
     <value>Multiplicador</value>
   </data>
   <data name="No" xml:space="preserve">
-    <value>No</value>
+    <value>Não</value>
   </data>
   <data name="Normal" xml:space="preserve">
-    <value>normalidade</value>
+    <value>Normal</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Outros</value>

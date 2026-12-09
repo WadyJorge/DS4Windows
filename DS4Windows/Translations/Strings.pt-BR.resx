@@ -513,7 +513,7 @@
     <value>Modo de vibração e nível de força:</value>
   </data>
   <data name="DualSRumbleModePassthru" xml:space="preserve">
-    <value>Modo Direto</value>
+    <value>Repasse</value>
   </data>
   <data name="DualSRumbleSpecificSettings" xml:space="preserve">
     <value>Configurações específicas de vibração do DualSense</value>
@@ -1024,529 +1024,534 @@ Desativado:
     <value>Outros</value>
   </data>
   <data name="OuterBind" xml:space="preserve">
-    <value>O vínculo externo</value>
+    <value>Vínculo Externo</value>
   </data>
   <data name="OuterBtn" xml:space="preserve">
-    <value>Outro Btn</value>
+    <value>Botão Externo</value>
   </data>
   <data name="OuterBtnDead" xml:space="preserve">
-    <value>Mais sobre: btn dead</value>
+    <value>Zona Morta do Botão Externo</value>
   </data>
   <data name="Passthru" xml:space="preserve">
-    <value>Passeio</value>
+    <value>Repasse</value>
   </data>
   <data name="Port" xml:space="preserve">
-    <value>Portão</value>
+    <value>Porta</value>
   </data>
   <data name="RecordBox.AddRumble" xml:space="preserve">
-    <value>Adicionar Rumble</value>
+    <value>Adicionar Vibração</value>
   </data>
   <data name="RecordBox.ChangeLightbarColor" xml:space="preserve">
-    <value>Mude a cor da luz</value>
+    <value>Alterar Cor da Barra de Luz</value>
   </data>
   <data name="RecordBox.DoubleClickWaitEdit" xml:space="preserve">
-    <value>Clique duas vezes em uma espera para editar o tempo</value>
+    <value>Clique duas vezes em uma pausa para editar o tempo</value>
   </data>
   <data name="RecordBox.FifthMB" xml:space="preserve">
-    <value>5o botão do mouse</value>
+    <value>5º Botão do Mouse</value>
   </data>
   <data name="RecordBox.FourthMB" xml:space="preserve">
-    <value>4o botão do mouse</value>
+    <value>4º Botão do Mouse</value>
   </data>
   <data name="RecordBox.InsertWait" xml:space="preserve">
-    <value>Insira esperando</value>
+    <value>Inserir Pausa</value>
   </data>
   <data name="RecordBox.LoadPreset" xml:space="preserve">
-    <value>Predefinição de Load</value>
+    <value>Carregar Predefinição</value>
   </data>
   <data name="RecordBox.MacroOrder" xml:space="preserve">
-    <value>Ordem Macro</value>
+    <value>Ordem da Macro</value>
   </data>
   <data name="RecordBox.PlayOnce" xml:space="preserve">
-    <value>Jogue uma vez</value>
+    <value>Executar Uma Vez</value>
   </data>
   <data name="RecordBox.RecordDelays" xml:space="preserve">
-    <value>Recorde de atrasos</value>
+    <value>Gravar Intervalos</value>
   </data>
   <data name="RecordBox.RepeatWhileHeld" xml:space="preserve">
-    <value>Repetir enquanto mantido</value>
+    <value>Repetir Enquanto Mantido</value>
   </data>
   <data name="RecordBox.SavePreset" xml:space="preserve">
-    <value>Salve a prévia</value>
+    <value>Salvar Predefinição</value>
   </data>
   <data name="RecordBox.UseActionToRecord" xml:space="preserve">
-    <value>Use o teclado/mouse + controlador 1 para gravar</value>
+    <value>Use o Teclado/Mouse + o Controle 1 para Gravar</value>
   </data>
   <data name="RecordBoxWin.WinTitle" xml:space="preserve">
-    <value>Edição Macro</value>
+    <value>Editar Macro</value>
   </data>
   <data name="Regular" xml:space="preserve">
-    <value>regularidade</value>
+    <value>Normal</value>
   </data>
   <data name="RenameProfileWin.TypeNewProfileName" xml:space="preserve">
-    <value>Por favor, digite o novo nome para usar para o arquivo XML do perfil selecionado.</value>
+    <value>Por favor, digite o novo nome que será usado pelo arquivo XML do perfil selecionado.</value>
   </data>
   <data name="RenameProfileWin.WinTitle" xml:space="preserve">
-    <value>Renomear o perfil</value>
+    <value>Renomear Perfil</value>
   </data>
   <data name="Rotation" xml:space="preserve">
     <value>Rotação</value>
   </data>
   <data name="ScanCode" xml:space="preserve">
-    <value>Escanear Código</value>
+    <value>Código de Varredura</value>
   </data>
   <data name="SelectedProfile" xml:space="preserve">
-    <value>Perfil selecionado</value>
+    <value>Perfil Selecionado</value>
   </data>
   <data name="ShiftModifier" xml:space="preserve">
-    <value>Mudança Modificador</value>
+    <value>Modificador Shift</value>
   </data>
   <data name="SkipVersion" xml:space="preserve">
-    <value>Versão Skip</value>
+    <value>Ignorar Versão</value>
   </data>
   <data name="SnapToCenter" xml:space="preserve">
-    <value>Snap para o centro</value>
+    <value>Centralizar Automaticamente</value>
   </data>
   <data name="Test" xml:space="preserve">
     <value>Teste</value>
   </data>
   <data name="TestHeavy" xml:space="preserve">
-    <value>Teste pesado</value>
+    <value>Testar Vibração Forte</value>
   </data>
   <data name="TestLight" xml:space="preserve">
-    <value>Teste de luz</value>
+    <value>Testar Vibração Leve</value>
   </data>
   <data name="Toggle" xml:space="preserve">
-    <value>Toggle em</value>
+    <value>Alternar</value>
   </data>
   <data name="TriggerEffect" xml:space="preserve">
-    <value>Efeito Trigger</value>
+    <value>Efeito do Gatilho</value>
   </data>
   <data name="TwoStageMode" xml:space="preserve">
-    <value>Duas fases da moda</value>
+    <value>Modo Dois Estágios</value>
   </data>
   <data name="UDPServer" xml:space="preserve">
     <value>Servidor UDP</value>
   </data>
   <data name="Unbound" xml:space="preserve">
-    <value>não ligado</value>
+    <value>Não Atribuído</value>
   </data>
   <data name="UpdaterWin.WinTitle" xml:space="preserve">
-    <value>Atualização da janela</value>
+    <value>Atualizador</value>
   </data>
   <data name="UseController" xml:space="preserve">
-    <value>Use um controlador</value>
+    <value>Usar Controle</value>
   </data>
   <data name="UseSmoothing" xml:space="preserve">
-    <value>Utilize o Smoothing</value>
+    <value>Usar Suavização</value>
   </data>
   <data name="Width" xml:space="preserve">
     <value>Largura</value>
   </data>
   <data name="XCenter" xml:space="preserve">
-    <value>X Centro</value>
+    <value>Centro X</value>
   </data>
   <data name="YCenter" xml:space="preserve">
-    <value>O Centro</value>
+    <value>Centro Y</value>
   </data>
   <data name="Yes" xml:space="preserve">
-    <value>Sim sim</value>
+    <value>Sim</value>
   </data>
   <data name="Active" xml:space="preserve">
     <value>Ativo</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>atualidade</value>
+    <value>Atual</value>
   </data>
   <data name="Intro" xml:space="preserve">
     <value>Introdução</value>
   </data>
   <data name="OutputSlotMan.InputNum" xml:space="preserve">
-    <value>INTRODUÇÃO #</value>
+    <value>Entrada #</value>
   </data>
   <data name="OutputSlotMan.XInputNum" xml:space="preserve">
     <value>XInput #</value>
   </data>
   <data name="Pitch" xml:space="preserve">
-    <value>Pitch</value>
+    <value>Inclinação Longitudinal</value>
   </data>
   <data name="PresetOptWin.OutputController" xml:space="preserve">
-    <value>Controlador de saída</value>
+    <value>Controle de Saída</value>
   </data>
   <data name="PresetOptWin.PresetMenu" xml:space="preserve">
-    <value>Predefinição do menu</value>
+    <value>Menu de Predefinições</value>
   </data>
   <data name="ReadingsControl.BatteryZero" xml:space="preserve">
     <value>Bateria: 0%</value>
   </data>
   <data name="ReadingsControl.InputDelayNA" xml:space="preserve">
-    <value>Duração da entrada: N/A</value>
+    <value>Atraso de Entrada: N/D</value>
   </data>
   <data name="ReadingsControl.SixAxisXText" xml:space="preserve">
-    <value>SixAxis: X Axis é virado para que seja mais fácil de ler</value>
+    <value>Sixaxis: o eixo X está invertido para facilitar a leitura</value>
   </data>
   <data name="Requested" xml:space="preserve">
-    <value>Requerido</value>
+    <value>Solicitado</value>
   </data>
   <data name="Roll" xml:space="preserve">
-    <value>Rola</value>
+    <value>Rolagem</value>
   </data>
   <data name="Yaw" xml:space="preserve">
-    <value>João</value>
+    <value>Guinada</value>
   </data>
   <data name="Appdata" xml:space="preserve">
-    <value>Aplicativo</value>
+    <value>Dados do Aplicativo</value>
   </data>
   <data name="ProgramFolder" xml:space="preserve">
-    <value>Programação Folha</value>
+    <value>Pasta do Programa</value>
   </data>
   <data name="SaveWhere.AppDataDescText" xml:space="preserve">
-    <value>Para aqueles que preferem uma instalação regular. configurações salvas em %appdata%\DS4Windows</value>
+    <value>Para quem prefere uma instalação padrão. As configurações são salvas em %appdata%\DS4Windows</value>
   </data>
   <data name="SaveWhere.DontDelete" xml:space="preserve">
-    <value>Não exclua as outras configurações ainda</value>
+    <value>Não Exclua as Outras Configurações Ainda</value>
   </data>
   <data name="SaveWhere.MultipleSaves" xml:space="preserve">
-    <value>Múltiplas localizações salvas detectadas</value>
+    <value>Vários locais de salvamento detectados</value>
   </data>
   <data name="SaveWhere.PickWhere" xml:space="preserve">
-    <value>Escolha onde você deseja que os perfis e configurações sejam salvos</value>
+    <value>Escolha onde deseja salvar os perfis e as configurações</value>
   </data>
   <data name="SaveWhere.ProgramFolderDescText" xml:space="preserve">
-    <value>Para aqueles que preferem um programa portátil. Nota: esta opção não funciona se em uma pasta admin w/o UAC</value>
+    <value>Para quem prefere um programa portátil.
+Observação: esta opção não funciona quando o programa está em uma pasta administrativa sem o UAC</value>
   </data>
   <data name="SaveWhere.WinTitle" xml:space="preserve">
-    <value>Salve onde</value>
+    <value>Escolher Local de Salvamento</value>
   </data>
   <data name="Welcome.BluetoothSettings" xml:space="preserve">
-    <value>Configurações Bluetooth</value>
+    <value>Configurações de Bluetooth</value>
   </data>
   <data name="Welcome.Step1HelpText" xml:space="preserve">
-    <value>Se esta janela aparecer novamente após a instalação, você pode precisar reiniciar seu PC.</value>
+    <value>Se esta janela reaparecer após a instalação, talvez seja necessário reiniciar o PC.</value>
   </data>
   <data name="Welcome.Step1Text" xml:space="preserve">
-    <value>Passo 1: Instale o VIIPER e o USB/IP</value>
+    <value>Etapa 1: Instalar o VIIPER e o USB/IP</value>
   </data>
   <data name="Welcome.Step2HelpText" xml:space="preserve">
-    <value>Esta construção requer Windows 10 ou Windows 11. VIIPER e USB/IP fornecem saída de controlador virtual; o antigo driver Windows 7 do Xbox 360 não é necessário.</value>
+    <value>Esta versão requer Windows 10 ou Windows 11. O VIIPER e o USB/IP fornecem saída para controles virtuais; o antigo driver do Xbox 360 para Windows 7 não é necessário.</value>
   </data>
   <data name="Welcome.Step2Text" xml:space="preserve">
-    <value>Passo 2: Verifique o suporte do controlador virtual</value>
+    <value>Etapa 2: Verificar o Suporte a Controles Virtuais</value>
   </data>
   <data name="Welcome.Step3BluetoothHelpText" xml:space="preserve">
-    <value>Depois do flash, vá para as configurações do Bluetooth e conecte-se ao "Controlador sem fio". Se solicitado, insira o código de par 0000. Uma vez emparelhado, você está pronto. Divirta-se!</value>
+    <value>Depois de concluir o processo, acesse as configurações de Bluetooth e conecte-se ao "Controlador sem fio". Se solicitado, insira o código de pareamento 0000. Após o pareamento, está tudo pronto. Divirta-se!</value>
   </data>
   <data name="Welcome.Step3HelpText" xml:space="preserve">
-    <value>Passo 3: Conectar o controlador DualShock 4. Para configurar wired/USB: Simplesmente ligue um micro-USB ao seu PC e DualShock 4. Para configurar Bluetooth (opcional): Segure o botão PS e compartilhe por 3 segundos.</value>
+    <value>Etapa 3: Conectar o controle DualShock 4.
+Para configurar via cabo/USB:
+Conecte um cabo micro-USB ao PC e ao DualShock 4.
+
+Para configurar via Bluetooth (opcional): mantenha pressionados os botões PS e SHARE por 3 segundos. A barra de luz começará a piscar duas vezes.</value>
   </data>
   <data name="Welcome.Step4HelpText" xml:space="preserve">
-    <value>Use HidHide para configurar e ocultar quaisquer controladores de entrada de outros aplicativos em execução no seu sistema.Alguns jogos exigem apenas um controlador para estar presente ou dupla entrada vai causar problemas no jogo.</value>
+    <value>Use o HidHide para configurar e ocultar os controles físicos de outros aplicativos em execução no sistema. Alguns jogos exigem que apenas um controle esteja presente; entradas duplicadas podem causar problemas no jogo.</value>
   </data>
   <data name="Welcome.Step4Text" xml:space="preserve">
-    <value>(Opcional) Passo 4: Instale o HidHide Driver</value>
+    <value>(Opcional) Etapa 4: Instalar o Driver do HidHide</value>
   </data>
   <data name="Welcome.Step5HelpText" xml:space="preserve">
-    <value>FakerInput fornece entrada virtual de teclado e mouse para perfis que precisam. É opcional para saída exclusiva do controlador. A compatibilidade depende do jogo e das restrições de entrada.</value>
+    <value>O FakerInput fornece entrada virtual de teclado e mouse para perfis que precisam dela. É opcional para saída exclusiva por controle. A compatibilidade depende do jogo e das restrições de entrada.</value>
   </data>
   <data name="Welcome.Step5Text" xml:space="preserve">
-    <value>(Opcional) Passo 5: Instale o driver FakerInput</value>
+    <value>(Opcional) Etapa 5: Instalar o Driver do FakerInput</value>
   </data>
   <data name="Welcome.WinTitle" xml:space="preserve">
     <value>Bem-vindo ao DS4Windows</value>
   </data>
   <data name="SpecialActionEdit.CheckBattery" xml:space="preserve">
-    <value>Verifique a vida da bateria</value>
+    <value>Verificar Carga da Bateria</value>
   </data>
   <data name="SpecialActionEdit.DisconnectBT" xml:space="preserve">
     <value>Desconectar do Bluetooth</value>
   </data>
   <data name="SpecialActionEdit.DoubleTapTrigger" xml:space="preserve">
-    <value>Duplo Tap Trigger</value>
+    <value>Tocar Duas Vezes no Gatilho</value>
   </data>
   <data name="SpecialActionEdit.HoldFor" xml:space="preserve">
-    <value>Mantenha por</value>
+    <value>Manter por</value>
   </data>
   <data name="SpecialActionEdit.HoldTrigger" xml:space="preserve">
-    <value>Conheça o Trigger</value>
+    <value>Manter Gatilho</value>
   </data>
   <data name="SpecialActionEdit.KeepKeyState" xml:space="preserve">
-    <value>Mantenha o estado chave</value>
+    <value>Manter Estado da Tecla</value>
   </data>
   <data name="SpecialActionEdit.LaunchProgram" xml:space="preserve">
-    <value>Lançar um programa</value>
+    <value>Iniciar um Programa</value>
   </data>
   <data name="SpecialActionEdit.LoadProfile" xml:space="preserve">
-    <value>Carregar um perfil</value>
+    <value>Carregar um Perfil</value>
   </data>
   <data name="SpecialActionEdit.MacroRecorded" xml:space="preserve">
-    <value>Macro gravado</value>
+    <value>Macro Gravada</value>
   </data>
   <data name="SpecialActionEdit.MultiAction" xml:space="preserve">
-    <value>Botão Multi-Ação</value>
+    <value>Botão de Ações Múltiplas</value>
   </data>
   <data name="SpecialActionEdit.PressingUnloadTrigger" xml:space="preserve">
-    <value>Descarregar o Trigger</value>
+    <value>Ao pressionar, remover gatilho</value>
   </data>
   <data name="SpecialActionEdit.PressKey" xml:space="preserve">
-    <value>Press/Toggle chave</value>
+    <value>Pressionar/Alternar Tecla</value>
   </data>
   <data name="SpecialActionEdit.RecordMacro" xml:space="preserve">
-    <value>Conheça o macro</value>
+    <value>Gravar uma Macro</value>
   </data>
   <data name="SpecialActionEdit.ReleasingUnloadTrigger" xml:space="preserve">
-    <value>Descarregar o Trigger</value>
+    <value>Ao soltar, remover gatilho</value>
   </data>
   <data name="SpecialActionEdit.RepeatWhileHeld" xml:space="preserve">
-    <value>Repetir enquanto mantido</value>
+    <value>Repetir Enquanto Mantido</value>
   </data>
   <data name="SpecialActionEdit.RunTriggerRelease" xml:space="preserve">
-    <value>Lançamento do Trigger</value>
+    <value>Executar ao Soltar o Gatilho</value>
   </data>
   <data name="SpecialActionEdit.SelectAction" xml:space="preserve">
-    <value>Selecione uma ação-</value>
+    <value>-Selecione uma Ação-</value>
   </data>
   <data name="SpecialActionEdit.SelectKey" xml:space="preserve">
-    <value>Selecione uma chave</value>
+    <value>Selecione uma Tecla</value>
   </data>
   <data name="SpecialActionEdit.SelectMacro" xml:space="preserve">
-    <value>Selecione uma macro</value>
+    <value>Selecione uma Macro</value>
   </data>
   <data name="SpecialActionEdit.SetUnloadTrigger" xml:space="preserve">
-    <value>Descarregar o Trigger</value>
+    <value>Definir Gatilho de Remoção</value>
   </data>
   <data name="SpecialActionEdit.SixAxisWheelCalib" xml:space="preserve">
-    <value>Calibração de rodas Sixaxis</value>
+    <value>Calibração do Volante Sixaxis</value>
   </data>
   <data name="SpecialActionEdit.SyncRun" xml:space="preserve">
-    <value>Corrida sincronizada</value>
+    <value>Execução Sincronizada</value>
   </data>
   <data name="SpecialActionEdit.TapTrigger" xml:space="preserve">
-    <value>Tap Trigger</value>
+    <value>Toque no Gatilho</value>
   </data>
   <data name="SpecialActionEdit.UnloadTriggerRelease" xml:space="preserve">
-    <value>Descarregar em Trigger Release</value>
+    <value>Remover ao Soltar o Gatilho</value>
   </data>
   <data name="SpecialActionEdit.UntoggleKeyBy" xml:space="preserve">
-    <value>Descarregar a chave por</value>
+    <value>Desativar tecla por</value>
   </data>
   <data name="SpecialActionEdit.ViaLightbar" xml:space="preserve">
-    <value>através da luz</value>
+    <value>pela barra de luz</value>
   </data>
   <data name="SpecialActionEdit.ViaNotification" xml:space="preserve">
-    <value>através da notificação</value>
+    <value>pela notificação</value>
   </data>
   <data name="UnloadTrigger" xml:space="preserve">
-    <value>Descarregar Trigger</value>
+    <value>Remover Gatilho</value>
   </data>
   <data name="OK" xml:space="preserve">
     <value>OK</value>
   </data>
   <data name="Custom" xml:space="preserve">
-    <value>Condições</value>
+    <value>Personalizado</value>
   </data>
   <data name="ControllerSupportMoonlight" xml:space="preserve">
-    <value>Suporte ao Controlador Virtual</value>
+    <value>Suporte a Controles Virtuais</value>
   </data>
   <data name="AdvancedSupport" xml:space="preserve">
-    <value>Apoio Avançado</value>
+    <value>Suporte Avançado</value>
   </data>
   <data name="UseDs3PitchRollSim" xml:space="preserve">
     <value>Estimar inclinação e rolagem</value>
   </data>
   <data name="StickCalibration" xml:space="preserve">
-    <value>Calibração</value>
+    <value>Calibração dos Analógicos</value>
   </data>
   <data name="XAxisOffset" xml:space="preserve">
-    <value>X-Axis em offset</value>
+    <value>Deslocamento do Eixo X</value>
   </data>
   <data name="YAxisOffset" xml:space="preserve">
-    <value>Acessórios offset</value>
+    <value>Deslocamento do Eixo Y</value>
   </data>
   <data name="AutomaticallyRecalibrateStick" xml:space="preserve">
-    <value>Recalibração automática do stick</value>
+    <value>Recalibrar o analógico automaticamente</value>
   </data>
   <data name="ProcessPriority" xml:space="preserve">
-    <value>PRIORIDADE DO PROCESSO</value>
+    <value>Prioridade do Processo</value>
   </data>
   <data name="RealTimeNoAdmin" xml:space="preserve">
-    <value>Selecionar prioridade em tempo real requer que o aplicativo seja executado no modo de administração.</value>
+    <value>Selecionar a prioridade em tempo real exige executar o aplicativo como administrador.</value>
   </data>
   <data name="ProfileSwitchNotification" xml:space="preserve">
-    <value>Notificação do perfil do switch</value>
+    <value>Exibir notificação de troca de perfil</value>
   </data>
   <data name="CreateLightbarMacro" xml:space="preserve">
-    <value>Criar uma macro lightbar</value>
+    <value>Criar Macro da Barra de Luz</value>
   </data>
   <data name="LightbarMode" xml:space="preserve">
-    <value>Luzes de Moda</value>
+    <value>Modo da Barra de Luz</value>
   </data>
   <data name="SolidColor" xml:space="preserve">
-    <value>Cores sólidas</value>
+    <value>Cor Sólida</value>
   </data>
   <data name="Macro" xml:space="preserve">
-    <value>macro</value>
+    <value>Macro</value>
   </data>
   <data name="Add" xml:space="preserve">
     <value>Adicionar</value>
   </data>
   <data name="ColorAndLength" xml:space="preserve">
-    <value>Cor e comprimento</value>
+    <value>Cor e duração</value>
   </data>
   <data name="SpecialActionEdit.CalibrateGyro" xml:space="preserve">
-    <value>Calibração Gyro</value>
+    <value>Calibrar Giroscópio</value>
   </data>
   <data name="HoldFor" xml:space="preserve">
-    <value>Mantenha por</value>
+    <value>Manter por</value>
   </data>
   <data name="FailedToRetrieveLatestVersion" xml:space="preserve">
-    <value>Não conseguiu recuperar a versão mais recente</value>
+    <value>Não foi possível obter a versão mais recente</value>
   </data>
   <data name="CancelCurrentMacro" xml:space="preserve">
-    <value>Cancelar macro atual</value>
+    <value>Cancelar Macro Atual</value>
   </data>
   <data name="CancelCurrentMacroTooltip" xml:space="preserve">
-    <value>Indica se a execução desta macro deve parar uma macro em execução</value>
+    <value>Indica se a execução desta macro deve interromper uma macro que já esteja em execução</value>
   </data>
   <data name="ExportSpecialActions" xml:space="preserve">
-    <value>Ações de Exportação</value>
+    <value>Exportar Ações</value>
   </data>
   <data name="InverseMotors" xml:space="preserve">
-    <value>Motores Inversos</value>
+    <value>Inverter Motores</value>
   </data>
   <data name="RetryUnsavedProfileChanges" xml:space="preserve">
-    <value>Retirar mudanças não salvas</value>
+    <value>Tentar salvar alterações novamente</value>
   </data>
   <data name="UnsavedProfileChangesNotice" xml:space="preserve">
-    <value>Algumas alterações de perfil não poderiam ser salvas. Verifique as permissões de arquivo e o espaço livre, em seguida, retry. consulte Log para detalhes. As alterações não salvas não são mantidas após fechar o DS4Windows. Descarregar pendente salva cancelamentos sem reverter as configurações ao vivo.</value>
+    <value>Não foi possível salvar algumas alterações do perfil. Verifique as permissões do arquivo e o espaço livre e tente novamente. Consulte o registro para obter detalhes. As alterações não salvas não serão mantidas depois que o DS4Windows for fechado. Descartar os salvamentos pendentes cancela as tentativas sem reverter as configurações atuais.</value>
   </data>
   <data name="DiscardPendingProfileSaves" xml:space="preserve">
-    <value>Descarregar pendente salvos</value>
+    <value>Descartar Salvamentos Pendentes</value>
   </data>
   <data name="UI_00073B71227C127D" xml:space="preserve">
-    <value>Tema e ícone da bandeja</value>
+    <value>Tema e Ícone da Bandeja</value>
   </data>
   <data name="UI_007D04AA395125D7" xml:space="preserve">
-    <value>Ainda não foram observadas conexões Joy-Con 2 incomparáveis.</value>
+    <value>Ainda não foram detectadas conexões de Joy-Con 2 não emparelhados.</value>
   </data>
   <data name="UI_00D95335A2830D56" xml:space="preserve">
-    <value>Ponto, rolar ou tocar com uma varinha</value>
+    <value>Apontar, rolar ou tocar com o analógico</value>
   </data>
   <data name="UI_00ED9B6886A171F4" xml:space="preserve">
-    <value>Pegada direita:</value>
+    <value>Analógico Direito:</value>
   </data>
   <data name="UI_0165915D4FECE5F0" xml:space="preserve">
-    <value>Range de rodas de direção</value>
+    <value>Alcance da Direção</value>
   </data>
   <data name="UI_01728AFF1E065AA3" xml:space="preserve">
-    <value>Volume do orador:</value>
+    <value>Volume do Alto-falante:</value>
   </data>
   <data name="UI_01825C1DE4F680DC" xml:space="preserve">
-    <value>Conecte e selecione um controlador Switch 2 Pro ou Joy-Con 2 antes de calibrar seu magnetômetro.</value>
+    <value>Conecte e selecione um controle Switch 2 Pro ou Joy-Con 2 antes de calibrar o magnetômetro.</value>
   </data>
   <data name="UI_01A1FEB4E1805756" xml:space="preserve">
-    <value>Usado apenas para um USB físico DualSense. Controladores Bluetooth transmitem áudio diretamente para o controlador.</value>
+    <value>Usado apenas por um DualSense físico conectado via USB. Os controles via Bluetooth transmitem o áudio diretamente para o controle.</value>
   </data>
   <data name="UI_01B90B73C75293E4" xml:space="preserve">
-    <value>BRC</value>
+    <value>Brk</value>
   </data>
   <data name="UI_01F1E42D56741A8B" xml:space="preserve">
-    <value>Use calibração guiada se uma vara se sentir desligada ou o alvo deslizar.</value>
+    <value>Use a calibração guiada se um analógico parecer desviado ou se a mira estiver flutuando.</value>
   </data>
   <data name="UI_01F5BD41E433FE23" xml:space="preserve">
-    <value>O controlador reconectado. Sua associação existente foi preservada. Meia Joy-Con ainda pode precisar de uma seleção de pares.</value>
+    <value>O controle foi reconectado. A associação existente foi preservada. As metades do Joy-Con ainda podem precisar de uma seleção de par.</value>
   </data>
   <data name="UI_022B893211679B80" xml:space="preserve">
-    <value>Trabalha por conta própria · Disponível em link</value>
+    <value>Funciona sozinho · Disponível para vincular</value>
   </data>
   <data name="UI_026684EC9AED2C96" xml:space="preserve">
     <value>A seleção do par foi cancelada.</value>
   </data>
   <data name="UI_02693D5AF96479F1" xml:space="preserve">
-    <value>Radialidade</value>
+    <value>Radial</value>
   </data>
   <data name="UI_028927CC41EA641C" xml:space="preserve">
-    <value>Botão Mapping</value>
+    <value>Mapeamento de Botões</value>
   </data>
   <data name="UI_0289895F5A0FF8A6" xml:space="preserve">
-    <value>Não pode listar vozes ou dispositivos de áudio: </value>
+    <value>Não foi possível listar as vozes ou os dispositivos de áudio: </value>
   </data>
   <data name="UI_02CDAABFCA805D6A" xml:space="preserve">
     <value>Duplicar</value>
   </data>
   <data name="UI_02E78A4139E6296F" xml:space="preserve">
-    <value>comprimento do pulso (ms)</value>
+    <value>Comprimento do Pulso (ms)</value>
   </data>
   <data name="UI_02ED84CCD3A61F5B" xml:space="preserve">
-    <value>O serviço de controle não está disponível.</value>
+    <value>O serviço do controle não está disponível.</value>
   </data>
   <data name="UI_02F23C102130521B" xml:space="preserve">
-    <value>Removido arquivo {0}; {1} não pôde ser removido.</value>
+    <value>Retenção salva. Removido(s) {0} arquivo(s); não foi possível remover {1}.</value>
   </data>
   <data name="UI_0303E18246708180" xml:space="preserve">
-    <value>Não conectado</value>
+    <value>Não Conectado</value>
   </data>
   <data name="UI_03603E3F8546BC09" xml:space="preserve">
-    <value>Pausa de imprensa:</value>
+    <value>Pressionar Pause:</value>
   </data>
   <data name="UI_036FCD2CA42ECBC0" xml:space="preserve">
-    <value>PluginDevVindow</value>
+    <value>Janela de Desenvolvimento de Plugins</value>
   </data>
   <data name="UI_03B99ACA7F6D4542" xml:space="preserve">
-    <value>Multiplicação</value>
+    <value>MultiAção</value>
   </data>
   <data name="UI_03CD2EC3B8207307" xml:space="preserve">
-    <value>Tendência constante ao tocar em uma mesa</value>
+    <value>Tendência constante ao apoiar o controle em uma superfície</value>
   </data>
   <data name="UI_03DF5B94E480D9AD" xml:space="preserve">
-    <value>O toque certo</value>
+    <value>Toque Correto</value>
   </data>
   <data name="UI_0420083462AED22D" xml:space="preserve">
-    <value>Inicie a descoberta do Bluetooth. Atualize em um instante para verificar o seu status.</value>
+    <value>Inicie a busca por dispositivos Bluetooth. Atualize em instantes para verificar o status.</value>
   </data>
   <data name="UI_042FAA34DC78336C" xml:space="preserve">
-    <value>Informações de bateria indisponíveis.</value>
+    <value>Informações da bateria indisponíveis.</value>
   </data>
   <data name="UI_044BA8A9AE43B296" xml:space="preserve">
-    <value>Sempre em</value>
+    <value>Sempre Ativado</value>
   </data>
   <data name="UI_04902A54D4F79A40" xml:space="preserve">
-    <value>Ajuste os rótulos dos botões, segure um Joy-Con de lado ou economize a bateria.</value>
+    <value>Ajuste os nomes dos botões, use um Joy-Con na posição lateral ou economize bateria.</value>
   </data>
   <data name="UI_049CB2351CD3540D" xml:space="preserve">
-    <value>Adicionado {0:N0} programa(s). {1:N0} já listado. {2:N0} item(s) indisponível ou não suportado ignorado.</value>
+    <value>{0:N0} programa(s) adicionado(s). {1:N0} já estava(m) listado(s). {2:N0} item(ns) indisponível(is) ou incompatível(is) ignorado(s).</value>
   </data>
   <data name="UI_04C1B439482A2369" xml:space="preserve">
-    <value>Retention saved. Removed {0} older log file(s).</value>
+    <value>Retenção salva. Removido(s) {0} arquivo(s) de registro antigo(s).</value>
   </data>
   <data name="UI_04DFAC3671B494AD" xml:space="preserve">
     <value>Desconectado</value>
   </data>
   <data name="UI_051C19D6AB0F7B09" xml:space="preserve">
-    <value>Escolha o padrão de som e vibração de cada alerta. Os arquivos WAV, MP3 e AIFF importados são salvos com as suas configurações. Clipes curtos de 1 a 3 segundos funcionam melhor (máximo 30 segundos).</value>
+    <value>Escolha o som e a vibração padrão de cada alerta. Os arquivos WAV, MP3 e AIFF importados são salvos junto das configurações. Clipes curtos de 1 a 3 segundos funcionam melhor (máximo de 30 segundos).</value>
   </data>
   <data name="UI_058AE7D02D28E84C" xml:space="preserve">
     <value>O som importado é muito grande.</value>
   </data>
   <data name="UI_05DABDBD3CBEB671" xml:space="preserve">
-    <value>Envie o aplicativo capturado apenas através do controlador AUX.</value>
+    <value>Envie o aplicativo capturado apenas pelo controle AUX.</value>
   </data>
   <data name="UI_064606C4AF0F2BEB" xml:space="preserve">
-    <value>Remover este programa e sua regra salvo</value>
+    <value>Remover este programa e sua regra salva</value>
   </data>
   <data name="UI_06539CB815AE0F5D" xml:space="preserve">
-    <value>Selecione um programa, configure seus perfis e, em seguida, salve a regra.</value>
+    <value>Selecione um programa, configure seus perfis e depois salve a regra.</value>
   </data>
   <data name="UI_06B4509235E70E66" xml:space="preserve">
-    <value>RShift</value>
+    <value>Shift Direito</value>
   </data>
   <data name="UI_06D533B9D31CA991" xml:space="preserve">
     <value>Apoie seus projetos</value>
   </data>
   <data name="UI_06E8D1525FC3847B" xml:space="preserve">
-    <value>Quando ativado abaixo, o direcionamento começa em segunda ação. Os botões de retenção ou troca voltam para as ações normais em vez disso.</value>
+    <value>Quando ativado abaixo, a alternação começa pela segunda ação. Os botões de manter pressionado ou alternar retornam às ações normais.</value>
   </data>
   <data name="UI_077937881579F755" xml:space="preserve">
-    <value>Sexaxis para cima</value>
+    <value>Sixaxis Para Cima</value>
   </data>
   <data name="UI_080AA6FFDB79597C" xml:space="preserve">
     <value>Desconecte o Bluetooth quando a Ação Especial do Controlador Desconectar estiver configurada e habilitada.</value>

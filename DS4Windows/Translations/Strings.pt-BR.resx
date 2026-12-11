@@ -2322,7 +2322,7 @@ Backup: </value>
     <value>Conectando {0} separadamente...</value>
   </data>
   <data name="UI_2A82375C59F96C27" xml:space="preserve">
-    <value>A descoberta Bluetooth está ativa. Há {0} controle{1} pronto{1} para parear ou reconectar.</value>
+    <value>A descoberta Bluetooth está ativa. Há {0} controle{1} para parear ou reconectar.</value>
   </data>
   <data name="UI_2A982EC54B97D436" xml:space="preserve">
     <value>Registra a duração de cada etapa de abertura do editor de perfil. Fica desativado por padrão; ative-o para diagnosticar lentidão no editor.</value>
